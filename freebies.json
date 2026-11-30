@@ -389,7 +389,8 @@
     "intro": [
       "Clipping apps charge you every month to chop up a video you already own.",
       "This does the same job on your own computer for $0. Free software does the cutting. A free script I made ties it together. ChatGPT is your producer: it finds the moments worth posting and writes the captions. You press Enter.",
-      "First run takes about an hour, most of it installing. After that, one podcast to a folder of clips is a few commands and a coffee."
+      "First run takes about an hour, most of it installing. After that, one long video to a folder of clips is a few commands and a coffee.",
+      "Works with anything where someone talks on camera: podcasts, YouTube videos, Facebook and TikTok lives, webinars, coaching calls, course lessons, sermons, interviews, Zoom calls."
     ],
     "blocks": [
       {
@@ -417,14 +418,14 @@
         "t": "ul",
         "items": [
           "A Windows or Mac computer. Not a phone.",
-          "The video file. If it's your own YouTube video, download it from YouTube Studio: Content, the three dots next to the video, Download.",
+          "The video file. A Zoom or webinar recording, a live replay you downloaded, the file off your camera or phone, or your own YouTube upload (YouTube Studio: Content, the three dots next to the video, Download).",
           "A free ChatGPT account.",
           "About an hour for the first run."
         ]
       },
       {
         "t": "note",
-        "text": "Only clip videos you own or have permission to use. Pulling someone else's podcast off YouTube and posting it breaks YouTube's rules and usually their copyright."
+        "text": "Only clip videos you own or have permission to use. Pulling someone else's video off YouTube and posting it breaks YouTube's rules and usually their copyright."
       },
       {
         "t": "step",
@@ -506,7 +507,7 @@
         "t": "ol",
         "items": [
           "Download the kit below and unzip it. You get a folder called ClipFactory.",
-          "Put your video inside it and rename the video podcast.mp4.",
+          "Put your video inside it and rename the video video.mp4.",
           "Open a command window in that folder. Windows: open the folder, click the address bar at the top, type powershell, press Enter. Mac: open Terminal, type cd and a space, drag the ClipFactory folder into the window, press Return."
         ]
       },
@@ -523,20 +524,20 @@
       {
         "t": "code",
         "label": "Windows",
-        "text": "py clipfactory.py transcribe podcast.mp4"
+        "text": "py clipfactory.py transcribe video.mp4"
       },
       {
         "t": "code",
         "label": "Mac",
-        "text": "python3 clipfactory.py transcribe podcast.mp4"
+        "text": "python3 clipfactory.py transcribe video.mp4"
       },
       {
         "t": "p",
-        "text": "The first run downloads the Whisper model, so give it a minute. Then it prints each line as it goes. A long podcast on an older laptop takes a while. Let it run. If it's crawling, add --model base to the end. Faster, a little less accurate."
+        "text": "The first run downloads the Whisper model, so give it a minute. Then it prints each line as it goes. A long video on an older laptop takes a while. Let it run. If it's crawling, add --model base to the end. Faster, a little less accurate."
       },
       {
         "t": "p",
-        "text": "You get podcast_transcript.txt. Every line has a start and end time, like this:"
+        "text": "You get video_transcript.txt. Every line has a start and end time, like this:"
       },
       {
         "t": "example",
@@ -544,7 +545,7 @@
       },
       {
         "t": "p",
-        "text": "Long transcript? It's also split into parts (podcast_transcript_part1.txt and so on) so each fits in one free ChatGPT message."
+        "text": "Long transcript? It's also split into parts (video_transcript_part1.txt and so on) so each fits in one free ChatGPT message."
       },
       {
         "t": "step",
@@ -559,7 +560,7 @@
         "t": "prompt",
         "n": 2,
         "title": "Find the clips",
-        "text": "You're my short-form video producer. Below is a timestamped transcript of my [podcast / live / video] about [TOPIC]. The people who watch me are [WHO THEY ARE].\n\nFind the [10] best moments to post as vertical clips on Reels, TikTok and Shorts.\n\nA good clip:\n- Is 20 to 60 seconds long.\n- Makes sense to someone who never saw the full video.\n- Opens with a strong line in the first 3 seconds: a bold claim, a surprising number, a question, the start of a story, or a hot take.\n- Ends on the payoff: the answer, the punchline or the lesson. Never mid-thought.\n\nSkip intros, sponsor reads, housekeeping and inside jokes.\n\nEach transcript line looks like [start - end] words. Use only times that appear in the transcript. Start each clip at the start time of the line where the hook begins. End it at the end time of the payoff line.\n\nFirst, list the clips best first, with one line each on why it works.\n\nThen give me the finished list in ONE code block, in exactly this format:\nnumber,start,end,title,hook\n1,12:05,12:48,Why I quit posting daily,I posted 400 times for $0\n\nNo commas inside titles or hooks. The hook is text for the top of the screen for the first 3 seconds: 6 words max, makes someone stop scrolling, and true to what's said in the clip.\n\n(If my transcript is long, I'll paste it in parts. Reply only \"got it\" until I write DONE.)\n\nTRANSCRIPT:\n[PASTE podcast_transcript.txt HERE]"
+        "text": "You're my short-form video producer. Below is a timestamped transcript of my [podcast / YouTube video / livestream / webinar / sermon / coaching call] about [TOPIC]. The people who watch me are [WHO THEY ARE].\n\nFind the [10] best moments to post as vertical clips on Reels, TikTok and Shorts.\n\nA good clip:\n- Is 20 to 60 seconds long.\n- Makes sense to someone who never saw the full video.\n- Opens with a strong line in the first 3 seconds: a bold claim, a surprising number, a question, the start of a story, or a hot take.\n- Ends on the payoff: the answer, the punchline or the lesson. Never mid-thought.\n\nSkip intros, sponsor reads, housekeeping and inside jokes.\n\nEach transcript line looks like [start - end] words. Use only times that appear in the transcript. Start each clip at the start time of the line where the hook begins. End it at the end time of the payoff line.\n\nFirst, list the clips best first, with one line each on why it works.\n\nThen give me the finished list in ONE code block, in exactly this format:\nnumber,start,end,title,hook\n1,12:05,12:48,Why I quit posting daily,I posted 400 times for $0\n\nNo commas inside titles or hooks. The hook is text for the top of the screen for the first 3 seconds: 6 words max, makes someone stop scrolling, and true to what's said in the clip.\n\n(If my transcript is long, I'll paste it in parts. Reply only \"got it\" until I write DONE.)\n\nTRANSCRIPT:\n[PASTE video_transcript.txt HERE]"
       },
       {
         "t": "p",
@@ -605,12 +606,12 @@
       {
         "t": "code",
         "label": "Windows",
-        "text": "py clipfactory.py cut podcast.mp4 clips.txt"
+        "text": "py clipfactory.py cut video.mp4 clips.txt"
       },
       {
         "t": "code",
         "label": "Mac",
-        "text": "python3 clipfactory.py cut podcast.mp4 clips.txt"
+        "text": "python3 clipfactory.py cut video.mp4 clips.txt"
       },
       {
         "t": "p",
@@ -624,7 +625,7 @@
         "t": "ul",
         "items": [
           "<b>--crop left</b> or <b>--crop right</b>: keeps that side of the frame.",
-          "<b>--crop fit</b>: keeps the whole picture over a blurred background. Best for two-person podcasts.",
+          "<b>--crop fit</b>: keeps the whole picture over a blurred background. Best for interviews, two-person shows and screen-share webinars.",
           "<b>--no-captions</b> or <b>--no-hook</b>: leaves those off."
         ]
       },
@@ -651,7 +652,7 @@
         "t": "prompt",
         "n": 4,
         "title": "Fix my clips",
-        "text": "I made [10] short clips with a free script and ran its check. Here's the report:\n[PASTE THE CHECK REPORT]\n\nHere's what I noticed when I watched them:\n[EXAMPLE: clip 3 starts mid-word. Clip 7's caption says THEIR instead of THERE. Clip 9 cuts my guest out of the frame.]\n\nFor each problem, give me the fix, step by step:\n- Timing: give me the corrected line for clips.txt.\n- Framing: tell me which --crop option to use (center, left, right or fit).\n- Caption words: tell me to open that clip's .ass file in the clips folder with Notepad or TextEdit, find the word, fix it and save.\n\nThen give me ONE command that re-makes only the clips I fixed, using --only with their numbers (like --only 3,7,9), plus --reuse-captions if I fixed caption words. I'm on [Windows / Mac], so start the command with [py / python3] clipfactory.py cut podcast.mp4 clips.txt"
+        "text": "I made [10] short clips with a free script and ran its check. Here's the report:\n[PASTE THE CHECK REPORT]\n\nHere's what I noticed when I watched them:\n[EXAMPLE: clip 3 starts mid-word. Clip 7's caption says THEIR instead of THERE. Clip 9 cuts the speaker out of the frame.]\n\nFor each problem, give me the fix, step by step:\n- Timing: give me the corrected line for clips.txt.\n- Framing: tell me which --crop option to use (center, left, right or fit).\n- Caption words: tell me to open that clip's .ass file in the clips folder with Notepad or TextEdit, find the word, fix it and save.\n\nThen give me ONE command that re-makes only the clips I fixed, using --only with their numbers (like --only 3,7,9), plus --reuse-captions if I fixed caption words. I'm on [Windows / Mac], so start the command with [py / python3] clipfactory.py cut video.mp4 clips.txt"
       },
       {
         "t": "step",
@@ -692,7 +693,7 @@
         "t": "prompt",
         "n": 7,
         "title": "The master prompt",
-        "text": "You're my short-form producer. I make [podcasts / videos] about [TOPIC] for [WHO WATCHES]. I'm using a free script called clipfactory.py that cuts clips from a list.\n\nDo this in order. Don't skip steps.\n\n1. Read the transcript below. Find the [10] best 20-to-60-second moments that stand on their own: strong first line, clear payoff, no context needed. Skip intros, sponsor reads and housekeeping.\n2. Tighten each one: start on the hook line, end right after the payoff. Each transcript line looks like [start - end] words. Use only times that appear in it.\n3. Write an on-screen hook for each: 6 words max, true to the clip.\n4. Give me the clip list in ONE code block, in exactly this format, no commas inside titles or hooks:\nnumber,start,end,title,hook\n5. For each clip: 3 caption first lines, a 40-to-80-word caption, a Shorts title under 60 characters, 3 to 5 hashtags, and a call to action that gets people to [WHAT I WANT THEM TO DO].\n6. A 14-day posting plan for [MY PLATFORMS] at [2] posts a day.\n\nPlain words. No hype. Don't invent facts.\n\nIf you can run commands on my computer, save the step 4 list as clips.txt in my ClipFactory folder, run the cut and check commands from the Clip Factory page, and show me the check report. If you can't, tell me what to run.\n\nTRANSCRIPT:\n[PASTE podcast_transcript.txt HERE]"
+        "text": "You're my short-form producer. I make [podcasts / YouTube videos / lives / webinars / sermons] about [TOPIC] for [WHO WATCHES]. I'm using a free script called clipfactory.py that cuts clips from a list.\n\nDo this in order. Don't skip steps.\n\n1. Read the transcript below. Find the [10] best 20-to-60-second moments that stand on their own: strong first line, clear payoff, no context needed. Skip intros, sponsor reads and housekeeping.\n2. Tighten each one: start on the hook line, end right after the payoff. Each transcript line looks like [start - end] words. Use only times that appear in it.\n3. Write an on-screen hook for each: 6 words max, true to the clip.\n4. Give me the clip list in ONE code block, in exactly this format, no commas inside titles or hooks:\nnumber,start,end,title,hook\n5. For each clip: 3 caption first lines, a 40-to-80-word caption, a Shorts title under 60 characters, 3 to 5 hashtags, and a call to action that gets people to [WHAT I WANT THEM TO DO].\n6. A 14-day posting plan for [MY PLATFORMS] at [2] posts a day.\n\nPlain words. No hype. Don't invent facts.\n\nIf you can run commands on my computer, save the step 4 list as clips.txt in my ClipFactory folder, run the cut and check commands from the Clip Factory page, and show me the check report. If you can't, tell me what to run.\n\nTRANSCRIPT:\n[PASTE video_transcript.txt HERE]"
       },
       {
         "t": "h2",
@@ -733,11 +734,11 @@
         "a": "Nobody honest can promise that. This gets you good clips fast. Picking the right moments and posting them is still the work."
       }
     ],
-    "closer": "Run it once on your own podcast this week. One hour of setup, then every episode turns into a stack of clips you didn't pay anyone to make.",
+    "closer": "Run it once on your next video this week. One hour of setup, then every podcast, live, webinar or sermon turns into a stack of clips you didn't pay anyone to make.",
     "cta": {
       "label": "Next: The Overlay Agency ($4)",
       "url": "/overlay-agency/",
-      "intro": "Once you can make clips, you're one step from a service people pay for. Podcasters and coaches film plenty and hate editing. The Overlay Agency is a $4 guide to selling one simple video service: who buys, what to say, what to charge. I co-own the software it uses, which is why it's $4."
+      "intro": "Once you can make clips, you're one step from a service people pay for. Podcasters, coaches, churches and local businesses film plenty and hate editing. The Overlay Agency is a $4 guide to selling one simple video service: who buys, what to say, what to charge. I co-own the software it uses, which is why it's $4."
     }
   }
 }

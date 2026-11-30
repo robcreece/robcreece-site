@@ -17,13 +17,14 @@
 <p class="sub">Turn one long video into 10 vertical clips with captions. Free tools cut it. ChatGPT picks the moments and writes the posts.</p>
 <p>Clipping apps charge you every month to chop up a video you already own.</p>
 <p>This does the same job on your own computer for $0. Free software does the cutting. A free script I made ties it together. ChatGPT is your producer: it finds the moments worth posting and writes the captions. You press Enter.</p>
-<p>First run takes about an hour, most of it installing. After that, one podcast to a folder of clips is a few commands and a coffee.</p>
+<p>First run takes about an hour, most of it installing. After that, one long video to a folder of clips is a few commands and a coffee.</p>
+<p>Works with anything where someone talks on camera: podcasts, YouTube videos, Facebook and TikTok lives, webinars, coaching calls, course lessons, sermons, interviews, Zoom calls.</p>
 <h2>How it works</h2>
 <ol class="steps"><li>Whisper (free, runs on your computer) turns your video into a transcript with timestamps.</li><li>You paste that transcript into ChatGPT. It picks the best 20-to-60-second moments and hands you a clip list.</li><li>The script cuts each clip, makes it vertical (1080x1920), burns in big captions and puts a hook on top for the first 3 seconds.</li><li>ChatGPT writes the captions, titles and a two-week posting plan.</li></ol>
 <p>One thing to be straight about: ChatGPT doesn&#x27;t edit the video. It&#x27;s the producer. FFmpeg is the editor. That split is why this costs nothing.</p>
 <h2>What you need</h2>
-<ul class="cut"><li>A Windows or Mac computer. Not a phone.</li><li>The video file. If it's your own YouTube video, download it from YouTube Studio: Content, the three dots next to the video, Download.</li><li>A free ChatGPT account.</li><li>About an hour for the first run.</li></ul>
-<p class="note">Only clip videos you own or have permission to use. Pulling someone else&#x27;s podcast off YouTube and posting it breaks YouTube&#x27;s rules and usually their copyright.</p>
+<ul class="cut"><li>A Windows or Mac computer. Not a phone.</li><li>The video file. A Zoom or webinar recording, a live replay you downloaded, the file off your camera or phone, or your own YouTube upload (YouTube Studio: Content, the three dots next to the video, Download).</li><li>A free ChatGPT account.</li><li>About an hour for the first run.</li></ul>
+<p class="note">Only clip videos you own or have permission to use. Pulling someone else&#x27;s video off YouTube and posting it breaks YouTube&#x27;s rules and usually their copyright.</p>
 <h2 class="stephead"><span class="n">01</span> Install the free tools</h2>
 <p>Three tools: FFmpeg (cuts video), Python (runs the script) and faster-whisper (the free, faster version of OpenAI&#x27;s Whisper transcriber). All free. No accounts. No API keys.</p>
 <h3>Windows</h3>
@@ -60,20 +61,20 @@ Rules:
 
 Start with step 1.</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb6').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
 <h2 class="stephead"><span class="n">02</span> Set up your folder</h2>
-<ol class="steps"><li>Download the kit below and unzip it. You get a folder called ClipFactory.</li><li>Put your video inside it and rename the video podcast.mp4.</li><li>Open a command window in that folder. Windows: open the folder, click the address bar at the top, type powershell, press Enter. Mac: open Terminal, type cd and a space, drag the ClipFactory folder into the window, press Return.</li></ol>
+<ol class="steps"><li>Download the kit below and unzip it. You get a folder called ClipFactory.</li><li>Put your video inside it and rename the video video.mp4.</li><li>Open a command window in that folder. Windows: open the folder, click the address bar at the top, type powershell, press Enter. Mac: open Terminal, type cd and a space, drag the ClipFactory folder into the window, press Return.</li></ol>
 <p><a class="btn" href="/downloads/clip-factory.zip" download>Download the Clip Factory kit (zip)</a></p>
 <h2 class="stephead"><span class="n">03</span> Transcribe the video</h2>
-<span class="codelabel">Windows</span><div class="copywrap"><pre class="promptbox code" id="cb7">py clipfactory.py transcribe podcast.mp4</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb7').innerText);this.textContent='Copied'">Copy</button></div>
-<span class="codelabel">Mac</span><div class="copywrap"><pre class="promptbox code" id="cb8">python3 clipfactory.py transcribe podcast.mp4</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb8').innerText);this.textContent='Copied'">Copy</button></div>
-<p>The first run downloads the Whisper model, so give it a minute. Then it prints each line as it goes. A long podcast on an older laptop takes a while. Let it run. If it&#x27;s crawling, add --model base to the end. Faster, a little less accurate.</p>
-<p>You get podcast_transcript.txt. Every line has a start and end time, like this:</p>
+<span class="codelabel">Windows</span><div class="copywrap"><pre class="promptbox code" id="cb7">py clipfactory.py transcribe video.mp4</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb7').innerText);this.textContent='Copied'">Copy</button></div>
+<span class="codelabel">Mac</span><div class="copywrap"><pre class="promptbox code" id="cb8">python3 clipfactory.py transcribe video.mp4</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb8').innerText);this.textContent='Copied'">Copy</button></div>
+<p>The first run downloads the Whisper model, so give it a minute. Then it prints each line as it goes. A long video on an older laptop takes a while. Let it run. If it&#x27;s crawling, add --model base to the end. Faster, a little less accurate.</p>
+<p>You get video_transcript.txt. Every line has a start and end time, like this:</p>
 <pre class="ex">[12:05 - 12:11] I posted every day for a year.
 [12:11 - 12:19] Four hundred posts. Do you know what I made?
 [12:19 - 12:22] Zero dollars.</pre>
-<p>Long transcript? It&#x27;s also split into parts (podcast_transcript_part1.txt and so on) so each fits in one free ChatGPT message.</p>
+<p>Long transcript? It&#x27;s also split into parts (video_transcript_part1.txt and so on) so each fits in one free ChatGPT message.</p>
 <h2 class="stephead"><span class="n">04</span> Have ChatGPT find the clips</h2>
 <p>Open ChatGPT. Paste this prompt, fill in the brackets, paste your transcript at the bottom.</p>
-<div class="pcard"><span class="mono">Prompt 2</span><h3>Find the clips</h3><div class="copywrap"><pre class="promptbox" id="cb9">You&#x27;re my short-form video producer. Below is a timestamped transcript of my [podcast / live / video] about [TOPIC]. The people who watch me are [WHO THEY ARE].
+<div class="pcard"><span class="mono">Prompt 2</span><h3>Find the clips</h3><div class="copywrap"><pre class="promptbox" id="cb9">You&#x27;re my short-form video producer. Below is a timestamped transcript of my [podcast / YouTube video / livestream / webinar / sermon / coaching call] about [TOPIC]. The people who watch me are [WHO THEY ARE].
 
 Find the [10] best moments to post as vertical clips on Reels, TikTok and Shorts.
 
@@ -98,7 +99,7 @@ No commas inside titles or hooks. The hook is text for the top of the screen for
 (If my transcript is long, I&#x27;ll paste it in parts. Reply only &quot;got it&quot; until I write DONE.)
 
 TRANSCRIPT:
-[PASTE podcast_transcript.txt HERE]</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb9').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
+[PASTE video_transcript.txt HERE]</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb9').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
 <p>It gives you a ranked list, then a block that looks like this:</p>
 <pre class="ex">number,start,end,title,hook
 1,12:05,12:48,Why I quit posting daily,I posted 400 times for $0
@@ -127,11 +128,11 @@ CLIP LIST:
 TRANSCRIPT LINES:
 [PASTE THE LINES FOR THESE CLIPS]</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb10').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
 <h2 class="stephead"><span class="n">06</span> Cut the clips</h2>
-<span class="codelabel">Windows</span><div class="copywrap"><pre class="promptbox code" id="cb11">py clipfactory.py cut podcast.mp4 clips.txt</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb11').innerText);this.textContent='Copied'">Copy</button></div>
-<span class="codelabel">Mac</span><div class="copywrap"><pre class="promptbox code" id="cb12">python3 clipfactory.py cut podcast.mp4 clips.txt</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb12').innerText);this.textContent='Copied'">Copy</button></div>
+<span class="codelabel">Windows</span><div class="copywrap"><pre class="promptbox code" id="cb11">py clipfactory.py cut video.mp4 clips.txt</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb11').innerText);this.textContent='Copied'">Copy</button></div>
+<span class="codelabel">Mac</span><div class="copywrap"><pre class="promptbox code" id="cb12">python3 clipfactory.py cut video.mp4 clips.txt</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb12').innerText);this.textContent='Copied'">Copy</button></div>
 <p>Your clips land in a folder called clips. Each one is 1080x1920, with big white captions timed to the words, the hook in a gold box at the top for 3 seconds, and the volume levelled for phones.</p>
 <p>Making it vertical means cutting the sides off a wide video. If the speaker gets cut out, add one of these to the end of the command:</p>
-<ul class="cut"><li><b>--crop left</b> or <b>--crop right</b>: keeps that side of the frame.</li><li><b>--crop fit</b>: keeps the whole picture over a blurred background. Best for two-person podcasts.</li><li><b>--no-captions</b> or <b>--no-hook</b>: leaves those off.</li></ul>
+<ul class="cut"><li><b>--crop left</b> or <b>--crop right</b>: keeps that side of the frame.</li><li><b>--crop fit</b>: keeps the whole picture over a blurred background. Best for interviews, two-person shows and screen-share webinars.</li><li><b>--no-captions</b> or <b>--no-hook</b>: leaves those off.</li></ul>
 <h2 class="stephead"><span class="n">07</span> Check every clip</h2>
 <span class="codelabel">Windows</span><div class="copywrap"><pre class="promptbox code" id="cb13">py clipfactory.py check clips</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb13').innerText);this.textContent='Copied'">Copy</button></div>
 <span class="codelabel">Mac</span><div class="copywrap"><pre class="promptbox code" id="cb14">python3 clipfactory.py check clips</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb14').innerText);this.textContent='Copied'">Copy</button></div>
@@ -140,14 +141,14 @@ TRANSCRIPT LINES:
 [PASTE THE CHECK REPORT]
 
 Here&#x27;s what I noticed when I watched them:
-[EXAMPLE: clip 3 starts mid-word. Clip 7&#x27;s caption says THEIR instead of THERE. Clip 9 cuts my guest out of the frame.]
+[EXAMPLE: clip 3 starts mid-word. Clip 7&#x27;s caption says THEIR instead of THERE. Clip 9 cuts the speaker out of the frame.]
 
 For each problem, give me the fix, step by step:
 - Timing: give me the corrected line for clips.txt.
 - Framing: tell me which --crop option to use (center, left, right or fit).
 - Caption words: tell me to open that clip&#x27;s .ass file in the clips folder with Notepad or TextEdit, find the word, fix it and save.
 
-Then give me ONE command that re-makes only the clips I fixed, using --only with their numbers (like --only 3,7,9), plus --reuse-captions if I fixed caption words. I&#x27;m on [Windows / Mac], so start the command with [py / python3] clipfactory.py cut podcast.mp4 clips.txt</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb15').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
+Then give me ONE command that re-makes only the clips I fixed, using --only with their numbers (like --only 3,7,9), plus --reuse-captions if I fixed caption words. I&#x27;m on [Windows / Mac], so start the command with [py / python3] clipfactory.py cut video.mp4 clips.txt</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb15').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
 <h2 class="stephead"><span class="n">08</span> Write the posts</h2>
 <div class="pcard"><span class="mono">Prompt 5</span><h3>Write the posts</h3><div class="copywrap"><pre class="promptbox" id="cb16">Write the post copy for each of these clips.
 
@@ -180,7 +181,7 @@ CLIPS (number, title, hook):
 [PASTE YOUR CLIP LIST]</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb17').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
 <h2>The shortcut: one master prompt</h2>
 <p>Done it once and know the steps? This does steps 4, 5, 8 and 9 in one go. Paste it with your transcript, save the clip list as clips.txt, then cut and check.</p>
-<div class="pcard"><span class="mono">Prompt 7</span><h3>The master prompt</h3><div class="copywrap"><pre class="promptbox" id="cb18">You&#x27;re my short-form producer. I make [podcasts / videos] about [TOPIC] for [WHO WATCHES]. I&#x27;m using a free script called clipfactory.py that cuts clips from a list.
+<div class="pcard"><span class="mono">Prompt 7</span><h3>The master prompt</h3><div class="copywrap"><pre class="promptbox" id="cb18">You&#x27;re my short-form producer. I make [podcasts / YouTube videos / lives / webinars / sermons] about [TOPIC] for [WHO WATCHES]. I&#x27;m using a free script called clipfactory.py that cuts clips from a list.
 
 Do this in order. Don&#x27;t skip steps.
 
@@ -197,7 +198,7 @@ Plain words. No hype. Don&#x27;t invent facts.
 If you can run commands on my computer, save the step 4 list as clips.txt in my ClipFactory folder, run the cut and check commands from the Clip Factory page, and show me the check report. If you can&#x27;t, tell me what to run.
 
 TRANSCRIPT:
-[PASTE podcast_transcript.txt HERE]</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb18').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
+[PASTE video_transcript.txt HERE]</pre><button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('cb18').innerText);this.textContent='Copied'">Copy the prompt</button></div></div>
 <h2>When something breaks</h2>
 <p>Something will. A missing tool, a typo, a file name that&#x27;s off by one letter. Copy everything the window printed and paste it in here.</p>
 <div class="pcard"><span class="mono">Prompt 8</span><h3>Fix my error</h3><div class="copywrap"><pre class="promptbox" id="cb19">I&#x27;m running a free video clipping script called clipfactory.py on my [Windows / Mac] computer. It uses Python, FFmpeg and faster-whisper.
@@ -214,10 +215,10 @@ Tell me in one plain sentence what went wrong. Then give me the fix one step at 
 <div class="qa"><h3>Can ChatGPT run all of this by itself?</h3><p>Some ChatGPT plans can run commands on your computer through the desktop app. It depends on your plan and your account. If yours can, the master prompt tells it to. If it can&#x27;t, it tells you what to type. The free way works either way.</p></div>
 <div class="qa"><h3>Is it really free?</h3><p>The tools are. FFmpeg, Python and Whisper are free and open source. The script is free. Free ChatGPT has message limits, so a very long transcript might take two sittings.</p></div>
 <div class="qa"><h3>Will my clips go viral?</h3><p>Nobody honest can promise that. This gets you good clips fast. Picking the right moments and posting them is still the work.</p></div>
-<p class="closer">Run it once on your own podcast this week. One hour of setup, then every episode turns into a stack of clips you didn&#x27;t pay anyone to make.</p>
+<p class="closer">Run it once on your next video this week. One hour of setup, then every podcast, live, webinar or sermon turns into a stack of clips you didn&#x27;t pay anyone to make.</p>
 <p class="foot">By Rob Reece &middot; robcreece.com &middot; CultLike Marketing</p>
 
-<p>Once you can make clips, you&#x27;re one step from a service people pay for. Podcasters and coaches film plenty and hate editing. The Overlay Agency is a $4 guide to selling one simple video service: who buys, what to say, what to charge. I co-own the software it uses, which is why it&#x27;s $4.</p><p style="margin-top:20px"><a class="btn ghost" href="/overlay-agency/">Next: The Overlay Agency ($4)</a></p>
+<p>Once you can make clips, you&#x27;re one step from a service people pay for. Podcasters, coaches, churches and local businesses film plenty and hate editing. The Overlay Agency is a $4 guide to selling one simple video service: who buys, what to say, what to charge. I co-own the software it uses, which is why it&#x27;s $4.</p><p style="margin-top:20px"><a class="btn ghost" href="/overlay-agency/">Next: The Overlay Agency ($4)</a></p>
 </div></section>
 <footer><div class="wrap fgrid">
 <div class="fcol"><a class="logo" href="/"><span>Rob Reece</span></a><p class="fabout">Simple offers. Honest copy. Organic traffic. Helping broke beginners get their first online sale.</p><p class="fmail"><a href="mailto:rob@robcreece.com">rob@robcreece.com</a></p></div>
