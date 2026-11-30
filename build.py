@@ -180,6 +180,9 @@ for m in magnets:
 </ol>
 <p style="color:var(--mute)">Your access link is inside that email.</p>
 </div></section>"""
+    if m.get("thanks_next"):  # optional next-step box on the thank-you page
+        tn = m["thanks_next"]
+        tbody = tbody.replace("</div></section>", f'<div class="formbox" style="margin-top:36px"><span class="mono">{e(tn["eyebrow"])}</span><h3 style="color:#0e0e0e">{e(tn["title"])}</h3><p>{e(tn["text"])}</p><p style="margin-top:14px"><a class="btn" href="{e(tn["url"])}">{e(tn["button"])}</a></p></div></div></section>', 1)
     t = dist / "thanks" / m["slug"]; t.mkdir(parents=True)
     (t / "index.html").write_text(layout(f"Thank you | {m['title']}", "Thanks for signing up.", tbody, f"/thanks/{m['slug']}/", noindex=True))
 

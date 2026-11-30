@@ -155,8 +155,15 @@
       "thanks_body": "It should land in a minute or two. If it doesn't, check Promotions or Spam and move it to your main inbox.",
       "delivery_label": "Open The Flip Kit",
       "delivery_url": "/r/flip-kit/",
-      "next_label": "Need a home for your $7 product? See the One-Chat Launchpad",
-      "next_url": "/launchpad/"
+      "next_label": "Ready for the next one? See PDF Profits ($7)",
+      "next_url": "/pdf-profits/",
+      "thanks_next": {
+        "eyebrow": "While you wait",
+        "title": "PDF Profits",
+        "text": "The Flip Kit turns one freebie into one $7 product. PDF Profits is how you make the next ones from scratch: pick a topic people already buy, build it with AI in your own words, and plan three in 30 days.",
+        "url": "/pdf-profits/",
+        "button": "See PDF Profits ($7)"
+      }
     }
   ],
   "hub": {
