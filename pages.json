@@ -414,6 +414,54 @@
       "welcome_title": "Your copy of The Overlay Agency",
       "upsell": null,
       "foot": "This is a guide for informational purposes. Rob Reece co-owns Grafsy, the software it recommends. No sales or income are guaranteed."
+    },
+    {
+      "slug": "pdf-profits",
+      "title": "PDF Profits",
+      "price": "$7",
+      "tag": "$7 guide",
+      "headline": "Turn What People Already Search For Into Small PDFs That Sell",
+      "sub": "A short, step-by-step guide to picking a PDF topic people pay for, building it with AI in your own words, and listing it for $7. Your first one listed in 24 hours. Three in 30 days.",
+      "product_id": "pdt_0Nt2pMzb8kgY34IPI3QKn",
+      "welcome_token": "4b5caf8af71795e4843a",
+      "button": "Get PDF Profits for $7",
+      "includes": [
+        "The four-test topic check: pick a PDF people already buy, so you don't build something nobody wants",
+        "The five-minute demand check on Etsy and Gumroad, so you see proof before you spend a weekend",
+        "How to gather raw material without copying anyone, so the product is yours to sell",
+        "Four copy-and-paste AI prompts: notes into a PDF, the do-it-now template, the sales page and 15 topic ideas",
+        "The 30-day plan for three PDFs and a $27 bundle, one day at a time, so you know what to do tomorrow"
+      ],
+      "bonuses": [],
+      "proof": "",
+      "needs": [
+        "A free ChatGPT, Claude or Gemini account.",
+        "A free Canva, Gamma or Google Docs account to lay out the PDF.",
+        "A place to sell it, like Etsy, Gumroad or your own checkout. Their fees are theirs."
+      ],
+      "not_for": [
+        "Anyone who wants a promise of income. Nobody honest can give you one.",
+        "Anyone looking to copy other people's content and resell it. This guide shows you how to make your own."
+      ],
+      "faq": [
+        [
+          "Do I need to be an expert?",
+          "No. You need to put useful information in order and add what you know. The guide shows how."
+        ],
+        [
+          "Is this the same as the free Flip Kit?",
+          "No. The Flip Kit turns one freebie into one $7 product. PDF Profits is how you make new PDFs from scratch, three in 30 days."
+        ],
+        [
+          "Does it guarantee sales?",
+          "No. It gives you the method, the prompts and the plan. What sells depends on your topic, your effort and your market."
+        ]
+      ],
+      "guarantee": "30-day guarantee: if the guide isn't useful to you, reply to any email from Rob within 30 days and you get your $7 back. No hoops.",
+      "welcome_title": "Your copy of PDF Profits",
+      "upsell": null,
+      "funnel_only": true,
+      "foot": "This is a guide for informational purposes. No sales or income are guaranteed."
     }
   ]
 }

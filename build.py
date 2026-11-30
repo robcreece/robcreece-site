@@ -262,6 +262,10 @@ for o in offers:
         shutil.copy(root / "assets/product/overlay-agency.pdf", w / "overlay-agency.pdf")
         inner = overlay.web_html(f"/welcome/{o['welcome_token']}/overlay-agency.pdf")
         inner += """<script>(function(){var a=new URLSearchParams(location.search).get('arm');var q='utm_source=robcreece&utm_medium=guide&utm_campaign=overlay-agency'+(a?'&utm_content='+encodeURIComponent(a):'');document.querySelectorAll('a.grafsy-link').forEach(function(l){l.href=l.href.split('?')[0]+'?'+q;});})();</script>"""
+    elif o["slug"] == "pdf-profits":
+        import pdfprofits
+        shutil.copy(root / "assets/product/pdf-profits.pdf", w / "pdf-profits.pdf")
+        inner = pdfprofits.web_html(f"/welcome/{o['welcome_token']}/pdf-profits.pdf")
     else:
         inner = f"""<h2>The Stage 6 prompt</h2><p>Paste this into your Launchpad chat once your site is live on your own domain. Fill in the [BRACKETS].</p>{prompt_box(rd('addon-prompt.txt'), 'ap')}{rd('addon-templates.html')}"""
     up = ""
