@@ -131,5 +131,41 @@
     "body": "The word list makes people reply. But a reply only turns into money if you have something to offer them.\n\nIf you don't have that yet, I made a free one-page cheat sheet for it. Seven steps from \"I have nothing to sell\" to your first buyer, with an AI prompt for each step.\n\n{SITE}/first-sale/\n\nNo cost. Same as the word list.\n\nAnd if you already have an offer, ignore this and go use \"quick question\" on ten people today.\n\nRob"
    }
   ]
+ },
+ "clip_factory_series": {
+  "name": "The Zero-Dollar Clip Factory: delivery + 4 follow-ups",
+  "trigger": "Added to audience: Clip Factory Leads",
+  "emails": [
+   {
+    "day": 0,
+    "send": "~1 minute after opt-in",
+    "subject": "The Clip Factory (your kit)",
+    "body": "Here it is: {SITE}/r/clip-factory/\n\nThe tools, the script and all 8 prompts.\n\nDon't try to do the whole thing tonight. Do step 1. Install the three free tools until your screen prints the word \"ready\". That's the only part that can feel like homework. Everything after it is copy, paste, Enter.\n\nIf it fights you, there's a prompt for that right under the install steps. Paste it into ChatGPT and it walks you through it one click at a time.\n\nOne favor. Hit reply and tell me what you'll clip first. Your podcast, a Facebook live, a Zoom call. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
+   },
+   {
+    "day": 1,
+    "send": "day 1",
+    "subject": "the line before the hook",
+    "body": "Most clips die in the first 3 seconds.\n\nNot because the moment is bad. Because the clip starts one line too early.\n\nNot this:\n\"So yeah, that's kind of what happened. Anyway, my first sale was seven bucks...\"\n\nThis:\n\"My first sale was seven bucks. And it changed everything.\"\n\nSame moment. Six seconds shorter. One of those gets scrolled past.\n\nThat's what Prompt 3 on the kit page does. It goes through your clip list and moves every start time to the line where the hook actually begins.\n\n{SITE}/r/clip-factory/\n\nRun it before you cut. Takes two minutes.\n\nRob"
+   },
+   {
+    "day": 3,
+    "send": "day 3",
+    "subject": "you already filmed it",
+    "body": "Quick math.\n\nA one-hour podcast has maybe 10 moments worth posting on their own.\n\nMost people post the full episode, share the link once, and wonder why nobody watched.\n\nThe episode isn't the content. It's the raw material. The 10 clips are what people actually see.\n\nYou already did the hard part. You sat down and talked for an hour. The Clip Factory turns that into two weeks of posts without opening an editor.\n\nIf you've cut your first batch, hit reply and tell me how many clips you got. If you got stuck, reply and tell me which step. I read these myself.\n\n{SITE}/r/clip-factory/\n\nRob"
+   },
+   {
+    "day": 5,
+    "send": "day 5",
+    "subject": "people pay for this",
+    "body": "Here's something most people miss.\n\nOnce you can make clean clips from a long video, you can do it for someone else.\n\nPodcasters, coaches and local businesses film plenty. They hate editing. A lot of them would rather pay somebody than learn it.\n\nI wrote a $4 guide on selling one simple video service like that. It's called The Overlay Agency. Who buys, the exact messages to send, and what to charge so you don't work for less than it costs you.\n\nFull disclosure: I co-own the software the guide uses. That's why it's $4. Weigh it with that in mind.\n\n{SITE}/overlay-agency/\n\nRob"
+   },
+   {
+    "day": 7,
+    "send": "day 7",
+    "subject": "last one on clips",
+    "body": "Last email about clipping, then I'll leave you alone on it.\n\nThree things decide if a clip works:\n\n1. The first line. Hook first. No warm-up.\n2. It stands alone. A stranger gets it with zero context.\n3. It ends on the payoff. Not mid-thought.\n\nEverything else, captions, crop, music, matters less than those three.\n\nThe kit has prompts for all of it: {SITE}/r/clip-factory/\n\nAnd if you want to turn this into money, The Overlay Agency is still $4: {SITE}/overlay-agency/\n\nWhat are you working on right now? Hit reply. One line.\n\nRob"
+   }
+  ]
  }
 }

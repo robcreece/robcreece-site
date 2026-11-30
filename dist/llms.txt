@@ -7,6 +7,7 @@
 - [The Robot Tells](https://robcreece.com/robot-tells/): 12 tells that scream 'AI wrote this', each with a 30-second fix.
 - [The AI Word List](https://robcreece.com/ai-word-list/): The words that move people to reply, call, or buy, with examples.
 - [The One-Prompt Website](https://robcreece.com/one-prompt-website/): One prompt that builds a free website and signup page with Claude.
+- [The Zero-Dollar Clip Factory](https://robcreece.com/clip-factory/): Turn one podcast into vertical, captioned clips with free tools and ChatGPT.
 
 ## Products
 - [The One-Chat Launchpad](https://robcreece.com/launchpad/) ($19): Paste one master prompt into Claude and answer its questions. You finish with a site you control and a page that collects emails. A starter template and two cheat sheets keep you from getting stuck, and you stay in control of every click.

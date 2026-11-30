@@ -186,7 +186,7 @@ for m in magnets:
 # ---------- freebie resource pages + PDFs ----------
 import freebies
 (dist / "downloads").mkdir(exist_ok=True)
-for pdf in (root / "assets/downloads").glob("*.pdf"):
+for pdf in list((root / "assets/downloads").glob("*.pdf")) + list((root / "assets/downloads").glob("*.zip")):
     shutil.copy(pdf, dist / "downloads" / pdf.name)
 for slug in freebies.DATA:
     d = dist / "r" / slug; d.mkdir(parents=True)

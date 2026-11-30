@@ -382,5 +382,362 @@
       }
     ],
     "closer": "Before you close this page: one problem picked, small thing built, price set, checkout link working, 5 helpful answers posted, 10 conversations started. Stuck on a step? Reply to the email this came in and tell me the number. I read every reply."
+  },
+  "clip-factory": {
+    "title": "The Zero-Dollar Clip Factory",
+    "subtitle": "Turn one long video into 10 vertical clips with captions. Free tools cut it. ChatGPT picks the moments and writes the posts.",
+    "intro": [
+      "Clipping apps charge you every month to chop up a video you already own.",
+      "This does the same job on your own computer for $0. Free software does the cutting. A free script I made ties it together. ChatGPT is your producer: it finds the moments worth posting and writes the captions. You press Enter.",
+      "First run takes about an hour, most of it installing. After that, one podcast to a folder of clips is a few commands and a coffee."
+    ],
+    "blocks": [
+      {
+        "t": "h2",
+        "text": "How it works"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Whisper (free, runs on your computer) turns your video into a transcript with timestamps.",
+          "You paste that transcript into ChatGPT. It picks the best 20-to-60-second moments and hands you a clip list.",
+          "The script cuts each clip, makes it vertical (1080x1920), burns in big captions and puts a hook on top for the first 3 seconds.",
+          "ChatGPT writes the captions, titles and a two-week posting plan."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "One thing to be straight about: ChatGPT doesn't edit the video. It's the producer. FFmpeg is the editor. That split is why this costs nothing."
+      },
+      {
+        "t": "h2",
+        "text": "What you need"
+      },
+      {
+        "t": "ul",
+        "items": [
+          "A Windows or Mac computer. Not a phone.",
+          "The video file. If it's your own YouTube video, download it from YouTube Studio: Content, the three dots next to the video, Download.",
+          "A free ChatGPT account.",
+          "About an hour for the first run."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Only clip videos you own or have permission to use. Pulling someone else's podcast off YouTube and posting it breaks YouTube's rules and usually their copyright."
+      },
+      {
+        "t": "step",
+        "n": 1,
+        "text": "Install the free tools"
+      },
+      {
+        "t": "p",
+        "text": "Three tools: FFmpeg (cuts video), Python (runs the script) and faster-whisper (the free, faster version of OpenAI's Whisper transcriber). All free. No accounts. No API keys."
+      },
+      {
+        "t": "h3",
+        "text": "Windows"
+      },
+      {
+        "t": "p",
+        "text": "Click Start, type PowerShell, open it. Paste these two lines and press Enter. Say yes if it asks."
+      },
+      {
+        "t": "code",
+        "text": "winget install -e --id Gyan.FFmpeg\nwinget install -e --id Python.Python.3.12"
+      },
+      {
+        "t": "p",
+        "text": "Close PowerShell. Open it again (this matters, it won't see the new tools otherwise). Then:"
+      },
+      {
+        "t": "code",
+        "text": "py -m pip install faster-whisper"
+      },
+      {
+        "t": "p",
+        "text": "Check it worked. The first line prints a version number. The second prints ready."
+      },
+      {
+        "t": "code",
+        "text": "ffmpeg -version\npy -c \"import faster_whisper; print('ready')\""
+      },
+      {
+        "t": "h3",
+        "text": "Mac"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Install Python from <a href=\"https://www.python.org/downloads/\">python.org/downloads</a>. Click the big yellow Download button and open the installer.",
+          "Install Homebrew from <a href=\"https://brew.sh/\">brew.sh</a>. Copy the one line on its home page into Terminal (Applications, Utilities, Terminal) and press Return. When it finishes, run the \"Next steps\" lines it prints.",
+          "Then paste these:"
+        ]
+      },
+      {
+        "t": "code",
+        "text": "brew install ffmpeg\npython3 -m pip install faster-whisper"
+      },
+      {
+        "t": "p",
+        "text": "Check it worked:"
+      },
+      {
+        "t": "code",
+        "text": "ffmpeg -version\npython3 -c \"import faster_whisper; print('ready')\""
+      },
+      {
+        "t": "p",
+        "text": "Stuck anywhere? Paste this into ChatGPT and it walks you through it one click at a time."
+      },
+      {
+        "t": "prompt",
+        "n": 1,
+        "title": "The setup coach",
+        "text": "You're my patient tech helper. I'm not technical.\n\nI'm on [Windows / Mac]. I want to install three free things so I can run a Python script that cuts my videos:\n1. FFmpeg\n2. Python 3.12\n3. The Python package faster-whisper\n\nRules:\n- Give me ONE step at a time. Wait for me to say \"done\" or paste what I see before you give the next step.\n- Tell me exactly where to click and exactly what to type. Put every command in its own code block.\n- On Windows use PowerShell and the \"py\" command. On Mac use Terminal and \"python3\".\n- After each install, give me a command that proves it worked and tell me what a good result looks like.\n- If I paste an error, explain it in one plain sentence, then give me the fix.\n- Free tools only.\n\nStart with step 1."
+      },
+      {
+        "t": "step",
+        "n": 2,
+        "text": "Set up your folder"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Download the kit below and unzip it. You get a folder called ClipFactory.",
+          "Put your video inside it and rename the video podcast.mp4.",
+          "Open a command window in that folder. Windows: open the folder, click the address bar at the top, type powershell, press Enter. Mac: open Terminal, type cd and a space, drag the ClipFactory folder into the window, press Return."
+        ]
+      },
+      {
+        "t": "download",
+        "href": "/downloads/clip-factory.zip",
+        "label": "Download the Clip Factory kit (zip)"
+      },
+      {
+        "t": "step",
+        "n": 3,
+        "text": "Transcribe the video"
+      },
+      {
+        "t": "code",
+        "label": "Windows",
+        "text": "py clipfactory.py transcribe podcast.mp4"
+      },
+      {
+        "t": "code",
+        "label": "Mac",
+        "text": "python3 clipfactory.py transcribe podcast.mp4"
+      },
+      {
+        "t": "p",
+        "text": "The first run downloads the Whisper model, so give it a minute. Then it prints each line as it goes. A long podcast on an older laptop takes a while. Let it run. If it's crawling, add --model base to the end. Faster, a little less accurate."
+      },
+      {
+        "t": "p",
+        "text": "You get podcast_transcript.txt. Every line has a start and end time, like this:"
+      },
+      {
+        "t": "example",
+        "text": "[12:05 - 12:11] I posted every day for a year.\n[12:11 - 12:19] Four hundred posts. Do you know what I made?\n[12:19 - 12:22] Zero dollars."
+      },
+      {
+        "t": "p",
+        "text": "Long transcript? It's also split into parts (podcast_transcript_part1.txt and so on) so each fits in one free ChatGPT message."
+      },
+      {
+        "t": "step",
+        "n": 4,
+        "text": "Have ChatGPT find the clips"
+      },
+      {
+        "t": "p",
+        "text": "Open ChatGPT. Paste this prompt, fill in the brackets, paste your transcript at the bottom."
+      },
+      {
+        "t": "prompt",
+        "n": 2,
+        "title": "Find the clips",
+        "text": "You're my short-form video producer. Below is a timestamped transcript of my [podcast / live / video] about [TOPIC]. The people who watch me are [WHO THEY ARE].\n\nFind the [10] best moments to post as vertical clips on Reels, TikTok and Shorts.\n\nA good clip:\n- Is 20 to 60 seconds long.\n- Makes sense to someone who never saw the full video.\n- Opens with a strong line in the first 3 seconds: a bold claim, a surprising number, a question, the start of a story, or a hot take.\n- Ends on the payoff: the answer, the punchline or the lesson. Never mid-thought.\n\nSkip intros, sponsor reads, housekeeping and inside jokes.\n\nEach transcript line looks like [start - end] words. Use only times that appear in the transcript. Start each clip at the start time of the line where the hook begins. End it at the end time of the payoff line.\n\nFirst, list the clips best first, with one line each on why it works.\n\nThen give me the finished list in ONE code block, in exactly this format:\nnumber,start,end,title,hook\n1,12:05,12:48,Why I quit posting daily,I posted 400 times for $0\n\nNo commas inside titles or hooks. The hook is text for the top of the screen for the first 3 seconds: 6 words max, makes someone stop scrolling, and true to what's said in the clip.\n\n(If my transcript is long, I'll paste it in parts. Reply only \"got it\" until I write DONE.)\n\nTRANSCRIPT:\n[PASTE podcast_transcript.txt HERE]"
+      },
+      {
+        "t": "p",
+        "text": "It gives you a ranked list, then a block that looks like this:"
+      },
+      {
+        "t": "example",
+        "text": "number,start,end,title,hook\n1,12:05,12:48,Why I quit posting daily,I posted 400 times for $0\n2,31:10,31:52,The $7 offer that worked,My first sale was $7\n3,47:22,48:05,Stop asking for the sale,This DM gets ignored"
+      },
+      {
+        "t": "p",
+        "text": "Copy that block. Open Notepad (Windows) or TextEdit (Mac, then Format, Make Plain Text). Paste. Save it as clips.txt in your ClipFactory folder."
+      },
+      {
+        "t": "p",
+        "text": "Read the hooks before you move on. Any hook that oversells what's in the clip gets fixed now, not after 300 people feel tricked."
+      },
+      {
+        "t": "step",
+        "n": 5,
+        "text": "Sharpen the hooks (optional, worth it)"
+      },
+      {
+        "t": "p",
+        "text": "Most clips flop in the first 3 seconds. Usually because they start one line too early. This prompt finds that."
+      },
+      {
+        "t": "ba",
+        "before": "[31:04] So yeah, that's kind of what happened with that. Anyway, my first sale was seven bucks...",
+        "after": "[31:10] My first sale was seven bucks. And it changed everything."
+      },
+      {
+        "t": "prompt",
+        "n": 3,
+        "title": "Sharpen the hooks",
+        "text": "Here's my clip list and the transcript lines for each clip. For every clip:\n\n1. Check the opening. If the real hook starts a line or two later, move the start time to that line.\n2. Check the ending. If it trails off after the payoff, move the end time earlier.\n3. Write 3 new on-screen hooks (6 words max each, true to the clip) and pick the best one.\n4. Flag any clip that needs context from earlier in the video to make sense. Drop it or tell me what to fix.\n\nUse only times that appear in the transcript lines.\n\nGive me the updated list in ONE code block, same format:\nnumber,start,end,title,hook\n\nCLIP LIST:\n[PASTE YOUR CLIP LIST]\n\nTRANSCRIPT LINES:\n[PASTE THE LINES FOR THESE CLIPS]"
+      },
+      {
+        "t": "step",
+        "n": 6,
+        "text": "Cut the clips"
+      },
+      {
+        "t": "code",
+        "label": "Windows",
+        "text": "py clipfactory.py cut podcast.mp4 clips.txt"
+      },
+      {
+        "t": "code",
+        "label": "Mac",
+        "text": "python3 clipfactory.py cut podcast.mp4 clips.txt"
+      },
+      {
+        "t": "p",
+        "text": "Your clips land in a folder called clips. Each one is 1080x1920, with big white captions timed to the words, the hook in a gold box at the top for 3 seconds, and the volume levelled for phones."
+      },
+      {
+        "t": "p",
+        "text": "Making it vertical means cutting the sides off a wide video. If the speaker gets cut out, add one of these to the end of the command:"
+      },
+      {
+        "t": "ul",
+        "items": [
+          "<b>--crop left</b> or <b>--crop right</b>: keeps that side of the frame.",
+          "<b>--crop fit</b>: keeps the whole picture over a blurred background. Best for two-person podcasts.",
+          "<b>--no-captions</b> or <b>--no-hook</b>: leaves those off."
+        ]
+      },
+      {
+        "t": "step",
+        "n": 7,
+        "text": "Check every clip"
+      },
+      {
+        "t": "code",
+        "label": "Windows",
+        "text": "py clipfactory.py check clips"
+      },
+      {
+        "t": "code",
+        "label": "Mac",
+        "text": "python3 clipfactory.py check clips"
+      },
+      {
+        "t": "p",
+        "text": "It checks the size, length and sound of every clip and flags anything off. Then watch each clip once, sound on. The script can't tell you a caption heard \"their\" when you said \"there.\" You can. If something's wrong, this prompt gives you the fix and the exact command to re-make only those clips."
+      },
+      {
+        "t": "prompt",
+        "n": 4,
+        "title": "Fix my clips",
+        "text": "I made [10] short clips with a free script and ran its check. Here's the report:\n[PASTE THE CHECK REPORT]\n\nHere's what I noticed when I watched them:\n[EXAMPLE: clip 3 starts mid-word. Clip 7's caption says THEIR instead of THERE. Clip 9 cuts my guest out of the frame.]\n\nFor each problem, give me the fix, step by step:\n- Timing: give me the corrected line for clips.txt.\n- Framing: tell me which --crop option to use (center, left, right or fit).\n- Caption words: tell me to open that clip's .ass file in the clips folder with Notepad or TextEdit, find the word, fix it and save.\n\nThen give me ONE command that re-makes only the clips I fixed, using --only with their numbers (like --only 3,7,9), plus --reuse-captions if I fixed caption words. I'm on [Windows / Mac], so start the command with [py / python3] clipfactory.py cut podcast.mp4 clips.txt"
+      },
+      {
+        "t": "step",
+        "n": 8,
+        "text": "Write the posts"
+      },
+      {
+        "t": "prompt",
+        "n": 5,
+        "title": "Write the posts",
+        "text": "Write the post copy for each of these clips.\n\nThe people who watch me: [WHO THEY ARE]\nWhat I want them to do after watching: [follow me / comment a word / click the link in my bio]\n\nFor each clip give me:\n- 3 options for the first line of the caption (the part that shows before \"more\"). Plain words. No hype.\n- A caption of 40 to 80 words that adds one thing the clip doesn't say.\n- A YouTube Shorts title under 60 characters.\n- 3 to 5 hashtags people in this niche actually search.\n- One call to action that matches what I want them to do.\n\nDon't invent facts or numbers that aren't in the clip. Write like a person talking, not a brand.\n\nCLIPS (title, hook and what's said):\n[PASTE YOUR CLIP LIST AND THE TRANSCRIPT LINES FOR EACH CLIP]"
+      },
+      {
+        "t": "ba",
+        "before": "Here are 3 amazing tips to grow your business! 🚀 #success #motivation",
+        "after": "I posted 400 times before I made a dollar. Here's the one change that fixed it."
+      },
+      {
+        "t": "step",
+        "n": 9,
+        "text": "Plan two weeks of posts"
+      },
+      {
+        "t": "prompt",
+        "n": 6,
+        "title": "Plan the posting",
+        "text": "I have [10] clips ready, with captions. I post on [Facebook Reels / Instagram / TikTok / YouTube Shorts] and I can post [2] times a day.\n\nMake me a 14-day posting plan as a table: day, platform, clip number, and the first comment I should leave on my own post (a question that gets people talking).\n\nRules:\n- Put the strongest clips on days 1, 2 and 4.\n- Never post the same clip on the same platform twice.\n- Leave at least 2 days between posts of the same clip on different platforms.\n\nCLIPS (number, title, hook):\n[PASTE YOUR CLIP LIST]"
+      },
+      {
+        "t": "h2",
+        "text": "The shortcut: one master prompt"
+      },
+      {
+        "t": "p",
+        "text": "Done it once and know the steps? This does steps 4, 5, 8 and 9 in one go. Paste it with your transcript, save the clip list as clips.txt, then cut and check."
+      },
+      {
+        "t": "prompt",
+        "n": 7,
+        "title": "The master prompt",
+        "text": "You're my short-form producer. I make [podcasts / videos] about [TOPIC] for [WHO WATCHES]. I'm using a free script called clipfactory.py that cuts clips from a list.\n\nDo this in order. Don't skip steps.\n\n1. Read the transcript below. Find the [10] best 20-to-60-second moments that stand on their own: strong first line, clear payoff, no context needed. Skip intros, sponsor reads and housekeeping.\n2. Tighten each one: start on the hook line, end right after the payoff. Each transcript line looks like [start - end] words. Use only times that appear in it.\n3. Write an on-screen hook for each: 6 words max, true to the clip.\n4. Give me the clip list in ONE code block, in exactly this format, no commas inside titles or hooks:\nnumber,start,end,title,hook\n5. For each clip: 3 caption first lines, a 40-to-80-word caption, a Shorts title under 60 characters, 3 to 5 hashtags, and a call to action that gets people to [WHAT I WANT THEM TO DO].\n6. A 14-day posting plan for [MY PLATFORMS] at [2] posts a day.\n\nPlain words. No hype. Don't invent facts.\n\nIf you can run commands on my computer, save the step 4 list as clips.txt in my ClipFactory folder, run the cut and check commands from the Clip Factory page, and show me the check report. If you can't, tell me what to run.\n\nTRANSCRIPT:\n[PASTE podcast_transcript.txt HERE]"
+      },
+      {
+        "t": "h2",
+        "text": "When something breaks"
+      },
+      {
+        "t": "p",
+        "text": "Something will. A missing tool, a typo, a file name that's off by one letter. Copy everything the window printed and paste it in here."
+      },
+      {
+        "t": "prompt",
+        "n": 8,
+        "title": "Fix my error",
+        "text": "I'm running a free video clipping script called clipfactory.py on my [Windows / Mac] computer. It uses Python, FFmpeg and faster-whisper.\n\nThe exact command I typed:\n[PASTE THE COMMAND]\n\nEverything it printed:\n[PASTE THE OUTPUT]\n\nTell me in one plain sentence what went wrong. Then give me the fix one step at a time, with every command in its own code block. Free tools only. If you need more information, ask me one question."
+      },
+      {
+        "t": "h2",
+        "text": "Straight answers"
+      },
+      {
+        "t": "qa",
+        "q": "Can I just give ChatGPT a YouTube link?",
+        "a": "No. It can't reliably grab a YouTube video, and pulling someone else's video breaks YouTube's rules. Use your own file. That's what step 2 is for."
+      },
+      {
+        "t": "qa",
+        "q": "Can ChatGPT run all of this by itself?",
+        "a": "Some ChatGPT plans can run commands on your computer through the desktop app. It depends on your plan and your account. If yours can, the master prompt tells it to. If it can't, it tells you what to type. The free way works either way."
+      },
+      {
+        "t": "qa",
+        "q": "Is it really free?",
+        "a": "The tools are. FFmpeg, Python and Whisper are free and open source. The script is free. Free ChatGPT has message limits, so a very long transcript might take two sittings."
+      },
+      {
+        "t": "qa",
+        "q": "Will my clips go viral?",
+        "a": "Nobody honest can promise that. This gets you good clips fast. Picking the right moments and posting them is still the work."
+      }
+    ],
+    "closer": "Run it once on your own podcast this week. One hour of setup, then every episode turns into a stack of clips you didn't pay anyone to make.",
+    "cta": {
+      "label": "Next: The Overlay Agency ($4)",
+      "url": "/overlay-agency/",
+      "intro": "Once you can make clips, you're one step from a service people pay for. Podcasters and coaches film plenty and hate editing. The Overlay Agency is a $4 guide to selling one simple video service: who buys, what to say, what to charge. I co-own the software it uses, which is why it's $4."
+    }
   }
 }

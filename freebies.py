@@ -10,13 +10,62 @@ def _nl(s):
     return e(s).replace("\n", "<br>")
 
 
+_BID = [0]
+
+
+def _copybox(text, label="Copy", cls="promptbox"):
+    _BID[0] += 1
+    pid = f"cb{_BID[0]}"
+    return (f'<div class="copywrap"><pre class="{cls}" id="{pid}">{e(text)}</pre>'
+            f'<button class="btn copybtn" type="button" onclick="navigator.clipboard.writeText(document.getElementById(\'{pid}\').innerText);this.textContent=\'Copied\'">{label}</button></div>')
+
+
+def blocks_html(blocks):
+    """Renders a list of simple content blocks. Text in ol/ul items and notes may hold
+    trusted inline HTML (<a>, <b>) written by us; everything else is escaped."""
+    _BID[0] = 0
+    out = []
+    for b in blocks:
+        t = b["t"]
+        if t == "h2":
+            out.append(f'<h2>{e(b["text"])}</h2>')
+        elif t == "h3":
+            out.append(f'<h3>{e(b["text"])}</h3>')
+        elif t == "step":
+            out.append(f'<h2 class="stephead"><span class="n">{b["n"]:02d}</span> {e(b["text"])}</h2>')
+        elif t == "p":
+            out.append(f'<p>{e(b["text"])}</p>')
+        elif t in ("ol", "ul"):
+            cls = ' class="steps"' if t == "ol" else ' class="cut"'
+            out.append(f'<{t}{cls}>' + "".join(f"<li>{i}</li>" for i in b["items"]) + f'</{t}>')
+        elif t == "note":
+            out.append(f'<p class="note">{e(b["text"])}</p>')
+        elif t == "code":
+            lab = f'<span class="codelabel">{e(b["label"])}</span>' if b.get("label") else ""
+            out.append(lab + _copybox(b["text"], "Copy", "promptbox code"))
+        elif t == "prompt":
+            out.append(f'<div class="pcard"><span class="mono">Prompt {b["n"]}</span><h3>{e(b["title"])}</h3>'
+                       + _copybox(b["text"], "Copy the prompt") + '</div>')
+        elif t == "example":
+            out.append(f'<pre class="ex">{e(b["text"])}</pre>')
+        elif t == "ba":
+            out.append(f'<div class="ba"><div class="b"><span>Before</span>{e(b["before"])}</div><div class="a"><span>After</span>{e(b["after"])}</div></div>')
+        elif t == "download":
+            out.append(f'<p><a class="btn" href="{e(b["href"])}" download>{e(b["label"])}</a></p>')
+        elif t == "qa":
+            out.append(f'<div class="qa"><h3>{e(b["q"])}</h3><p>{e(b["a"])}</p></div>')
+    return "\n".join(out)
+
+
 def content_html(slug):
     d = DATA[slug]
     out = []
     out.append(f'<p class="sub">{e(d["subtitle"])}</p>')
     out += [f"<p>{e(p)}</p>" for p in d["intro"]]
 
-    if "items" in d:
+    if "blocks" in d:
+        out.append(blocks_html(d["blocks"]))
+    elif "items" in d:
         for i, t in enumerate(d["items"], 1):
             ba = ""
             if t.get("before") and t.get("after"):
@@ -54,7 +103,7 @@ def web_body(slug, pdf_url):
 <h1>{e(d["title"])}</h1>
 {content_html(slug)}
 {('<p style="margin-top:34px"><a class="btn" href="' + e(pdf_url) + '">Download the PDF</a></p>') if pdf_url else ""}
-{('<p style="margin-top:20px"><a class="btn ghost" href="' + e(d["cta"]["url"]) + '">' + e(d["cta"]["label"]) + '</a></p>') if d.get("cta") else ""}
+{(('<p>' + e(d["cta"]["intro"]) + '</p>') if d.get("cta", {}).get("intro") else "")}{('<p style="margin-top:20px"><a class="btn ghost" href="' + e(d["cta"]["url"]) + '">' + e(d["cta"]["label"]) + '</a></p>') if d.get("cta") else ""}
 </div></section>'''
 
 
