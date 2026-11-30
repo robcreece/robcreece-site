@@ -193,6 +193,11 @@ for slug in freebies.DATA:
     ttl = freebies.DATA[slug]["title"]
     (d / "index.html").write_text(layout(f"{ttl} | Rob Reece", freebies.DATA[slug]["subtitle"], freebies.web_body(slug, f"/downloads/{slug}.pdf" if (root / "assets/downloads" / f"{slug}.pdf").exists() else None), f"/r/{slug}/", noindex=True))
 
+# standalone designed kit pages (assets/kits/<slug>.html -> /r/<slug>/)
+for _k in (root / "assets/kits").glob("*.html"):
+    _d = dist / "r" / _k.stem; _d.mkdir(parents=True, exist_ok=True)
+    shutil.copy(_k, _d / "index.html")
+
 # ---------- paid offers: sales pages + welcome (delivery) pages ----------
 L = root / "launchpad" / "rendered"
 def rd(n): return (L / n).read_text()

@@ -167,5 +167,41 @@
     "body": "Last email about clipping, then I'll leave you alone on it.\n\nThree things decide if a clip works:\n\n1. The first line. Hook first. No warm-up.\n2. It stands alone. A stranger gets it with zero context.\n3. It ends on the payoff. Not mid-thought.\n\nEverything else, captions, crop, music, matters less than those three.\n\nThe kit has prompts for all of it: {SITE}/r/clip-factory/\n\nAnd if you want to turn this into money, The Overlay Agency is still $4: {SITE}/overlay-agency/\n\nWhat are you working on right now? Hit reply. One line.\n\nRob"
    }
   ]
+ },
+ "flip_kit_series": {
+  "name": "The Freebie-to-$7 Flip Kit: delivery + 4 follow-ups",
+  "trigger": "Added to audience: Flip Kit Leads",
+  "emails": [
+   {
+    "day": 0,
+    "send": "~1 minute after opt-in",
+    "subject": "The Flip Kit (your copy)",
+    "body": "Here it is: {SITE}/r/flip-kit/\n\nNine cards. There's a PDF on that page too, if you'd rather print it and fill it in with a pen.\n\nDon't try to read the whole thing tonight. Do Card 2, the 2-minute audit. Tick the boxes honestly. If you tick 2 or more, you don't have an email problem. You have a who-is-on-the-list problem, and the rest of the kit fixes that.\n\nOne favor. Hit reply and tell me the name of the freebie you're flipping first. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam. And I'll tell you if it passes the \"never flip\" test.\n\nRob"
+   },
+   {
+    "day": 1,
+    "send": "day 1",
+    "subject": "don't sell this one",
+    "body": "Before you flip anything, check it against Card 3.\n\nThree freebies you should never try to sell:\n\n1. The resource list. Links to other people's free stuff. Nobody pays for a bookmark folder.\n2. The motivation PDF. Mindset shifts and quotes. Feelings don't sell for $7. Results do.\n3. The 90-day payoff. If it takes longer than a weekend to use, a $7 buyer feels ripped off by Thursday.\n\nIf yours is one of those, don't polish it. Start fresh with the Flip Formula on Card 4.\n\n{SITE}/r/flip-kit/\n\nRob"
+   },
+   {
+    "day": 3,
+    "send": "day 3",
+    "subject": "topics are free",
+    "body": "\"Email marketing tips\" is a topic. Topics are free.\n\n\"5 copy-and-paste emails for your first week\" is an outcome. You can see the finish line in the name. Outcomes get paid for.\n\nThat's step 2 on Card 4. The formula:\n\n[Number] + [thing they get] + for [who] + who [pain]\n\nExample: \"30 Fill-in-the-Blank Posts for Affiliates Who Hate Writing.\"\n\nRename yours today. It takes ten minutes, and it changes how the whole thing sells.\n\nWant a second pair of eyes? Reply with your new name. I read these myself.\n\n{SITE}/r/flip-kit/\n\nRob"
+   },
+   {
+    "day": 5,
+    "send": "day 5",
+    "subject": "where does it live?",
+    "body": "Once your $7 product has a name and a price, it needs a place to live.\n\nA one-page sales page. A thank-you page with the sentence from Card 6. A signup, so buyers land on their own list.\n\nYou can stitch that together from five different tools. Or you can do what I did.\n\nI built robcreece.com, its free kits and its signup pages in one chat with Claude. I packaged the process as The One-Chat Launchpad. It's $19. You paste one master prompt, answer its questions, and finish with a site you control and a page that collects emails.\n\nIt doesn't promise sales. Nothing honest does. It gets you a home for the product you just flipped.\n\n{SITE}/launchpad/\n\nRob"
+   },
+   {
+    "day": 7,
+    "send": "day 7",
+    "subject": "count purchases, not comments",
+    "body": "Last email about the flip, then I'll leave you alone on it.\n\nThree mistakes I see all the time:\n\n1. Pricing it at zero \"just for launch.\" That's a freebie with extra steps. Charge from day one.\n2. Making it big. If it took you more than a weekend, it's too big for $7.\n3. Mixing your lists. Keep buyers separate, so you always know who paid.\n\nThen post it where you posted the freebie. \"It's $7, link in comments, saves you a week.\" Fewer people will take you up on it. That's the point. Count purchases, not comments.\n\nThe kit: {SITE}/r/flip-kit/\nThe Launchpad, still $19: {SITE}/launchpad/\n\nWhat are you flipping? Hit reply. One line.\n\nRob"
+   }
+  ]
  }
 }

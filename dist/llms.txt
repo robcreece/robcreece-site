@@ -8,6 +8,7 @@
 - [The AI Word List](https://robcreece.com/ai-word-list/): The words that move people to reply, call, or buy, with examples.
 - [The One-Prompt Website](https://robcreece.com/one-prompt-website/): One prompt that builds a free website and signup page with Claude.
 - [The Zero-Dollar Clip Factory](https://robcreece.com/clip-factory/): Turn any long video into vertical, captioned clips with free tools and ChatGPT.
+- [The Freebie-to-$7 Flip Kit](https://robcreece.com/flip-kit/): Turn a freebie nobody buys from into a $7 product, with the sales page and buyer emails.
 
 ## Products
 - [The One-Chat Launchpad](https://robcreece.com/launchpad/) ($19): Paste one master prompt into Claude and answer its questions. You finish with a site you control and a page that collects emails. A starter template and two cheat sheets keep you from getting stuck, and you stay in control of every click.

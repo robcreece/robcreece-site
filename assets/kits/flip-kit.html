@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://robcreece.com/r/flip-kit/">
+<title>Freebie-to-$7 Flip Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: blunt, plain, no hype. Rob talking straight to a beginner.
+   IDEA: a stack of hard-edged working cards, like a printed field kit you fill in with a pen.
+   PICTURE: the cover's crossed-out red FREE stamp beside a gold $7 tag.
+   COLOUR and TYPE: #111111 ground, white Anton headings, red #CC0000 and gold #F5C518 accents, #EDEDED body in Space Grotesk.
+   LAYOUT: cover band, one row of card links, then nine numbered cards in one readable column. */
+:root{color-scheme:dark;--bg:#111111;--card:#1a1a1a;--line:#2c2c2c;--ink:#EDEDED;--dim:#a7a7a7;--white:#fff;--red:#CC0000;--gold:#F5C518}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;color:var(--white);line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--gold)}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(5vw,16px)}
+
+/* cover */
+.cover{padding:clamp(36px,6vw,80px) 0 clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.cover h1{font-size:clamp(46px,8vw,84px);letter-spacing:.5px}
+.cover h1 span{color:var(--gold)}
+.rule{height:4px;width:96px;background:var(--red);margin:18px 0}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--white);margin:0 0 18px;max-width:30ch}
+.by{color:var(--dim);font-size:15px;margin:0}
+.by b{color:var(--ink);font-weight:500}
+.stamp{width:100%;max-width:360px;justify-self:center}
+.stamp svg{width:100%;height:auto;display:block}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:14px;color:var(--dim)}
+.meta span{border:1px solid var(--line);padding:4px 10px}
+
+/* nav */
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);max-width:880px;margin:0 auto;scrollbar-width:thin}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border:1px solid var(--line);min-height:40px;display:flex;align-items:center}
+nav a b{color:var(--gold);margin-right:6px;font-weight:700}
+nav a:hover,nav a:focus-visible{border-color:var(--gold)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+
+/* cards */
+main{padding:clamp(24px,4vw,48px) 0 64px}
+.card{background:var(--card);border:1px solid var(--line);padding:clamp(22px,4vw,40px);margin:0 0 22px}
+.card h2{font-size:clamp(30px,4.6vw,44px)}
+.card h2 small{display:block;font-family:"Space Grotesk",sans-serif;font-size:14px;color:var(--gold);font-weight:700;margin-bottom:8px;letter-spacing:.2px}
+.card .rule{margin:14px 0 22px;width:72px;height:3px}
+.card p{margin:0 0 14px}
+.card ol,.card ul{margin:0 0 14px;padding-left:1.3em}
+.card li{margin:0 0 10px}
+.card strong{color:var(--white)}
+.callout{border-left:3px solid var(--red);padding:10px 0 10px 16px;margin:18px 0 0;color:var(--white)}
+.callout.gold{border-color:var(--gold)}
+
+/* audit */
+.checks{list-style:none;padding:0!important}
+.checks label{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);cursor:pointer;min-height:48px}
+.checks input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--dim);margin:2px 0 0;display:grid;place-content:center;cursor:pointer}
+.checks input:checked{border-color:var(--red);background:var(--red)}
+.checks input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.verdict{margin-top:16px;padding:14px 16px;border:1px solid var(--line);font-weight:500}
+.verdict.hot{border-color:var(--red);color:var(--white)}
+
+/* never flip */
+.never{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px}
+.never div{border:1px solid var(--line);padding:16px;position:relative}
+.never h3{font-size:22px;margin:4px 0 8px}
+.never .no{font-family:Anton,sans-serif;color:var(--red);border:2px solid var(--red);display:inline-block;padding:0 8px;transform:rotate(-6deg);font-size:15px}
+.never p{margin:0;font-size:15px}
+
+/* fields */
+.step{border-top:1px solid var(--line);padding:18px 0 4px}
+.step:first-of-type{border-top:0;padding-top:0}
+.step h3{font-size:24px;margin-bottom:8px}
+.step h3 i{font-style:normal;color:var(--gold);margin-right:10px}
+.field{display:block;margin:10px 0 12px}
+.field span{display:block;font-size:14px;color:var(--dim);margin-bottom:6px}
+.field input{width:100%;font:16px "Space Grotesk",sans-serif;color:var(--white);background:#0d0d0d;border:1px solid var(--line);border-bottom:2px solid var(--gold);padding:12px;min-height:46px}
+.field input::placeholder{color:#6d6d6d}
+.formula{background:#0d0d0d;border:1px dashed var(--line);padding:10px 14px;font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.pills button{font:15px "Space Grotesk",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);padding:8px 14px;min-height:44px;cursor:pointer}
+.pills button[aria-pressed=true]{border-color:var(--gold);color:#111;background:var(--gold);font-weight:700}
+
+/* sales page */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.tpl dt{color:var(--gold);font-weight:700;font-size:15px;margin-top:12px}
+.tpl dd{margin:2px 0 0}
+.preview{background:#f4f1ea;color:#111;padding:24px 20px;text-align:center;border:1px solid var(--line)}
+.preview .pt{font-size:12px;color:#666;margin:0 0 10px;text-align:left}
+.preview h4{font-family:Anton,sans-serif;font-weight:400;font-size:28px;line-height:1.08;margin:0 0 8px;text-wrap:balance}
+.preview .sub{color:#333;margin:0 0 14px;font-size:15px}
+.preview ul{text-align:left;font-size:15px;padding-left:1.2em;margin:0 0 14px}
+.preview .price{font-family:Anton,sans-serif;font-size:34px;margin:4px 0}
+.preview .buy{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:12px 28px;margin:6px 0 8px}
+.preview .fine{font-size:13px;color:#555;margin:0}
+.rules{color:var(--white);font-weight:700}
+
+/* quote + copy */
+.quote{font-size:clamp(19px,2.4vw,23px);color:var(--white);background:#0d0d0d;border:1px solid var(--line);padding:20px;margin:12px 0}
+.quote mark{background:none;color:var(--gold);font-weight:700}
+.quote .hl{color:var(--red);font-weight:700}
+.btn{font:700 15px "Space Grotesk",sans-serif;background:var(--gold);color:#111;border:0;padding:10px 18px;min-height:44px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ok{font-size:14px;color:var(--gold)}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 12px}
+th{text-align:left;color:var(--gold);font-weight:700;border-bottom:2px solid var(--red);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td:first-child{font-family:Anton,sans-serif;color:var(--white);font-size:20px;width:2.2em}
+td:nth-child(2){white-space:nowrap}
+
+/* next step */
+.next{border-color:var(--gold)}
+.cta{display:inline-block;background:var(--gold);color:#111;font-weight:700;text-decoration:none;padding:14px 26px;margin:6px 0 14px;min-height:48px}
+.todo{border:1px dashed var(--gold);color:var(--gold);font-size:14px;padding:8px 12px;margin:0 0 14px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--dim);font-size:14px}
+footer p{margin:0 0 6px}
+
+@media(max-width:700px){.never{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+  .cover .wrap{grid-template-columns:minmax(0,1fr)}
+  .stamp{max-width:280px;order:2}
+  table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important;white-space:normal!important}
+  .stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--gold);font-family:"Space Grotesk",sans-serif;font-size:13px;font-weight:700}
+  .stack td:empty{display:none}
+}
+@media print{nav,.btn,.row .ok,.pills{display:none!important}.card{break-inside:avoid}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="cover" id="cover">
+  <div class="wrap">
+    <div>
+      <h1>Freebie-to-<span>$7</span> Flip Kit</h1>
+      <div class="rule"></div>
+      <p class="lede">Stop building a list of collectors. Start building a list of buyers.</p>
+      <p class="by"><b>Rob Reece</b> / CultLike Marketing</p>
+      <div class="meta"><span>9 cards</span><span>15 to 20 minutes to read</span><span>One evening to finish</span></div>
+      <p style="margin:20px 0 0"><a class="cta" href="/downloads/flip-kit.pdf" download>DOWNLOAD THE PDF</a></p>
+    </div>
+    <div class="stamp" aria-hidden="true">
+      <svg viewBox="0 0 360 300">
+        <g transform="rotate(-9 140 120)">
+          <rect x="20" y="58" width="240" height="110" fill="none" stroke="#CC0000" stroke-width="8"/>
+          <rect x="34" y="72" width="212" height="82" fill="none" stroke="#CC0000" stroke-width="3"/>
+          <text x="140" y="140" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="78" fill="#CC0000" letter-spacing="4">FREE</text>
+        </g>
+        <line x1="22" y1="196" x2="262" y2="36" stroke="#EDEDED" stroke-width="10" stroke-linecap="square"/>
+        <g transform="rotate(8 270 210)">
+          <path d="M200 160 h120 a8 8 0 0 1 8 8 v84 a8 8 0 0 1 -8 8 h-120 l-34 -50 z" fill="#F5C518"/>
+          <circle cx="190" cy="210" r="8" fill="#111111"/>
+          <path d="M120 150 C150 170 170 196 182 208" fill="none" stroke="#EDEDED" stroke-width="3"/>
+          <text x="258" y="236" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="64" fill="#111111">$7</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Kit cards"><div class="scroll">
+  <a href="#audit"><b>2</b>Audit</a><a href="#never"><b>3</b>Never flip</a><a href="#formula"><b>4</b>Flip formula</a><a href="#sales-page"><b>5</b>Sales page</a><a href="#thank-you"><b>6</b>Thank-you line</a><a href="#emails"><b>7</b>Buyer emails</a><a href="#where"><b>8</b>Where to post</a><a href="#next"><b>9</b>Next step</a>
+</div></nav>
+
+<main class="wrap">
+
+<section class="card" id="audit">
+  <h2><small>Card 2</small>Collector or Buyer? The 2-Minute Freebie Audit</h2>
+  <div class="rule"></div>
+  <p>Tick each that's true:</p>
+  <ul class="checks">
+    <li><label><input type="checkbox" data-k="a1"> Almost nobody clicks links in my emails.</label></li>
+    <li><label><input type="checkbox" data-k="a2"> Most replies are "where's the download?"</label></li>
+    <li><label><input type="checkbox" data-k="a3"> I've asked my list to buy something and heard nothing.</label></li>
+    <li><label><input type="checkbox" data-k="a4"> I don't know which people on my list have ever paid me.</label></li>
+  </ul>
+  <p class="verdict" id="verdict" aria-live="polite"><strong>2 or more ticked:</strong> you have a who-is-on-the-list problem, not an email problem. Keep going.</p>
+  <p class="callout"><strong>Rule:</strong> A free opt-in can't tell a collector from a buyer. A small price can.</p>
+</section>
+
+<section class="card" id="never">
+  <h2><small>Card 3</small>Never Flip These 3</h2>
+  <div class="rule"></div>
+  <div class="never">
+    <div><span class="no">NO</span><h3>1. The resource list</h3><p>Links to other people's free stuff. Nobody pays for a bookmark folder.</p></div>
+    <div><span class="no">NO</span><h3>2. The motivation PDF</h3><p>Mindset shifts and quotes. Feelings don't sell for $7. Results do.</p></div>
+    <div><span class="no">NO</span><h3>3. The 90-day payoff</h3><p>If it takes longer than a weekend to use, a $7 buyer feels ripped off by Thursday.</p></div>
+  </div>
+  <p class="callout">If your freebie is one of these, skip it and start fresh with Card 4.</p>
+</section>
+
+<section class="card" id="formula">
+  <h2><small>Card 4</small>The Flip Formula (5 steps)</h2>
+  <div class="rule"></div>
+  <div class="step">
+    <h3><i>1</i>Shrink the promise</h3>
+    <p>To one problem they have tonight.</p>
+    <label class="field"><span>My freebie promises:</span><input data-k="f1" placeholder="How to start affiliate marketing"></label>
+    <label class="field"><span>One problem inside it they have tonight:</span><input data-k="f2" placeholder="I don't know what to post"></label>
+  </div>
+  <div class="step">
+    <h3><i>2</i>Rename it as an outcome, not a topic</h3>
+    <p class="formula">[Number] + [thing they get] + for [who] + who [pain]</p>
+    <p>Example: "30 Fill-in-the-Blank Posts for Affiliates Who Hate Writing."</p>
+    <label class="field"><span>My new name:</span><input data-k="f3" placeholder="Your outcome name"></label>
+  </div>
+  <div class="step">
+    <h3><i>3</i>Add the do-it-now piece</h3>
+    <p>Pick one:</p>
+    <div class="pills" id="pieces" role="group" aria-label="Do-it-now piece">
+      <button type="button" aria-pressed="false">template</button><button type="button" aria-pressed="false">fill-in script</button><button type="button" aria-pressed="false">swipe file</button><button type="button" aria-pressed="false">checklist</button><button type="button" aria-pressed="false">calculator</button>
+    </div>
+    <label class="field"><span>Mine:</span><input data-k="f4" id="mine" placeholder="30 post templates, each with a blank for my offer"></label>
+  </div>
+  <div class="step">
+    <h3><i>4</i>Price it at $7 with a real checkout</h3>
+    <p>Buyers go on a separate, tagged <strong>buyer list</strong>.</p>
+  </div>
+  <div class="step">
+    <h3><i>5</i>One-page sales page</h3>
+    <p>Fill it in on <a href="#sales-page">Card 5</a>.</p>
+  </div>
+</section>
+
+<section class="card" id="sales-page">
+  <h2><small>Card 5</small>The One-Page $7 Sales Page</h2>
+  <div class="rule"></div>
+  <p>Fill in the blanks. The preview builds as you type.</p>
+  <div class="two">
+    <div>
+      <dl class="tpl">
+        <dt>Headline</dt><dd>Stop [annoying problem]. [Outcome] in [short time].</dd>
+        <dt>Subhead</dt><dd>The [product type] for [who] who [pain].</dd>
+        <dt>3 bullets</dt>
+        <dd>Get [the do-it-now piece] so you can [result] tonight.<br>Skip [common mistake or time waste].<br>Works even if [their biggest objection].</dd>
+        <dt>Price</dt><dd>$7. One time.</dd>
+        <dt>Button</dt><dd>GET IT NOW</dd>
+        <dt>Under the button</dt><dd>Instant download. Use it in the next 10 minutes.</dd>
+      </dl>
+      <label class="field"><span>Headline</span><input data-k="s1" placeholder="Stop staring at a blank post."></label>
+      <label class="field"><span>Subhead</span><input data-k="s2" placeholder="The post pack for affiliates who hate writing."></label>
+      <label class="field"><span>Bullet 1</span><input data-k="s3" placeholder="Get 30 fill-in posts so you can post tonight."></label>
+      <label class="field"><span>Bullet 2</span><input data-k="s4" placeholder="Skip an hour of staring at the screen."></label>
+      <label class="field"><span>Bullet 3</span><input data-k="s5" placeholder="Works even if you hate writing."></label>
+    </div>
+    <div>
+      <div class="preview" aria-live="polite">
+        <p class="pt">Your page preview</p>
+        <h4 id="pH">Stop [annoying problem]. [Outcome] in [short time].</h4>
+        <p class="sub" id="pS">The [product type] for [who] who [pain].</p>
+        <ul><li id="pB1">Get [the do-it-now piece] so you can [result] tonight.</li><li id="pB2">Skip [common mistake or time waste].</li><li id="pB3">Works even if [their biggest objection].</li></ul>
+        <p class="price">$7</p><p class="fine">One time.</p>
+        <span class="buy">GET IT NOW</span>
+        <p class="fine">Instant download. Use it in the next 10 minutes.</p>
+      </div>
+      <div class="row" style="margin-top:12px"><button class="btn" type="button" id="copySales">Copy my sales page</button><span class="ok" id="copySalesOk"></span></div>
+    </div>
+  </div>
+  <p class="callout rules">No income claims. No fake timers. No fake scarcity.</p>
+</section>
+
+<section class="card" id="thank-you">
+  <h2><small>Card 6</small>The Thank-You Page Sentence (the bridge)</h2>
+  <div class="rule"></div>
+  <p>The hottest moment with any buyer is the second after they pay. Don't waste it on "check your email." Paste this and fill it in:</p>
+  <p class="quote">"Most people who get this <span class="hl">also use</span> <mark id="tA">[affiliate product]</mark>, because it does <mark id="tB">[the next step this product doesn't cover]</mark> for you. <mark id="tC">[Link]</mark>"</p>
+  <label class="field"><span>Affiliate product</span><input data-k="t1" placeholder="Name of the affiliate product"></label>
+  <label class="field"><span>The next step this product doesn't cover</span><input data-k="t2" placeholder="What it does that your $7 product doesn't"></label>
+  <label class="field"><span>Link</span><input data-k="t3" placeholder="Your affiliate link"></label>
+  <div class="row"><button class="btn" type="button" id="copyTy">Copy my sentence</button><span class="ok" id="copyTyOk"></span></div>
+  <p class="callout gold"><strong>Rule:</strong> your $7 product solves the small problem. Your affiliate offer solves the bigger problem that comes right after.</p>
+</section>
+
+<section class="card" id="emails">
+  <h2><small>Card 7</small>The 5 Buyer Emails (outline)</h2>
+  <div class="rule"></div>
+  <table class="stack">
+    <thead><tr><th>#</th><th>Send</th><th>Job</th><th>Subject idea</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Right away</td><td>Deliver + "do this one thing first"</td><td>Your [product] is inside (start here)</td></tr>
+      <tr><td>2</td><td>Day 1</td><td>Quick win or mistake to avoid</td><td>Don't do this with your [product]</td></tr>
+      <tr><td>3</td><td>Day 2</td><td>Name the bigger problem coming next</td><td>The wall you'll hit next</td></tr>
+      <tr><td>4</td><td>Day 3</td><td>Affiliate offer as the fix, plus why you'd use it</td><td>What I use for [bigger problem]</td></tr>
+      <tr><td>5</td><td>Day 5</td><td>Story (yours or a buyer's) + link reminder</td><td>[Name] was stuck right where you are</td></tr>
+    </tbody>
+  </table>
+  <p class="callout">Keep each email under 150 words. One link per email.</p>
+</section>
+
+<section class="card" id="where">
+  <h2><small>Card 8</small>Where to Post It (organic, $0 ads)</h2>
+  <div class="rule"></div>
+  <p>Same places you posted the freebie. Only the call to action changes.</p>
+  <ul>
+    <li><strong>Facebook profile:</strong> a story post about the problem, then "it's $7, link in comments, saves you a week."</li>
+    <li><strong>Facebook page and groups (where allowed):</strong> the before/after of your flip.</li>
+    <li><strong>YouTube:</strong> link in the description and pinned comment of every related video and Short.</li>
+  </ul>
+  <p class="callout"><strong>Expect fewer takers than the freebie. That's the point. Count purchases, not comments.</strong></p>
+</section>
+
+<section class="card next" id="next">
+  <h2><small>Card 9</small>Your Next Step: Put It on Your Own Site</h2>
+  <div class="rule"></div>
+  <p>You just flipped one freebie into one $7 product. Now it needs a home: the one-page sales page from Card 5, a thank-you page for the sentence on Card 6, and a signup so your buyers land on their own list.</p>
+  <p><strong>The One-Chat Launchpad</strong> builds that with you in one chat with Claude. You paste one master prompt, answer its questions, and finish with a site you control and a page that collects emails. It's the same kind of setup this kit is sitting on right now.</p>
+  <a class="cta" href="/launchpad/" id="nextStep">SEE THE LAUNCHPAD ($19)</a>
+  <p style="margin-top:16px">Not ready for that? Fine. Take your Card 5 sales page and post it with your checkout link this week. Count purchases, not comments.</p>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <p>Freebie-to-$7 Flip Kit. Rob Reece / CultLike Marketing. <a href="/">robcreece.com</a></p>
+  <p>No income claims. Results depend on your effort, your offer and your market. <a href="/earnings-disclaimer/">Earnings disclaimer</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
+  <p>What you type on this page stays in this browser only.</p>
+</div></footer>
+
+<script>
+{
+  const store = {
+    get(k){ try { return localStorage.getItem('flipkit:' + k); } catch(e){ return null; } },
+    set(k,v){ try { localStorage.setItem('flipkit:' + k, v); } catch(e){} }
+  };
+  const $ = (s) => document.querySelector(s);
+  const val = (k, d) => { const el = document.querySelector('[data-k="' + k + '"]'); const v = el && el.value.trim(); return v || d; };
+
+  const boxes = [...document.querySelectorAll('.checks input')];
+  const verdict = $('#verdict');
+  const base = verdict.innerHTML;
+  const updateAudit = () => {
+    const n = boxes.filter(b => b.checked).length;
+    verdict.classList.toggle('hot', n >= 2);
+    verdict.innerHTML = base + (n ? ' <span style="color:var(--gold)">You ticked ' + n + ' of 4.</span>' : '');
+  };
+
+  const updateSales = () => {
+    $('#pH').textContent = val('s1', 'Stop [annoying problem]. [Outcome] in [short time].');
+    $('#pS').textContent = val('s2', 'The [product type] for [who] who [pain].');
+    $('#pB1').textContent = val('s3', 'Get [the do-it-now piece] so you can [result] tonight.');
+    $('#pB2').textContent = val('s4', 'Skip [common mistake or time waste].');
+    $('#pB3').textContent = val('s5', 'Works even if [their biggest objection].');
+  };
+  const updateTy = () => {
+    $('#tA').textContent = val('t1', '[affiliate product]');
+    $('#tB').textContent = val('t2', "[the next step this product doesn't cover]");
+    $('#tC').textContent = val('t3', '[Link]');
+  };
+
+  for (const b of boxes) {
+    b.checked = store.get(b.dataset.k) === '1';
+    b.addEventListener('change', () => { store.set(b.dataset.k, b.checked ? '1' : '0'); updateAudit(); });
+  }
+  for (const el of document.querySelectorAll('input[data-k]:not([type=checkbox])')) {
+    el.value = store.get(el.dataset.k) || '';
+    el.addEventListener('input', () => { store.set(el.dataset.k, el.value); updateSales(); updateTy(); });
+  }
+
+  const pills = [...document.querySelectorAll('#pieces button')];
+  const savedPiece = store.get('piece');
+  for (const p of pills) {
+    if (p.textContent === savedPiece) p.setAttribute('aria-pressed', 'true');
+    p.addEventListener('click', () => {
+      for (const q of pills) q.setAttribute('aria-pressed', q === p ? 'true' : 'false');
+      store.set('piece', p.textContent);
+      const mine = $('#mine');
+      if (!mine.value.trim()) { mine.placeholder = 'My ' + p.textContent + ': '; mine.focus(); }
+    });
+  }
+
+  const copy = (text, okEl) => {
+    const ok = $(okEl);
+    navigator.clipboard.writeText(text)
+      .then(() => { ok.textContent = 'Copied.'; })
+      .catch(() => { ok.textContent = 'Copy was blocked here. Select the text and copy it by hand.'; });
+  };
+  $('#copySales').addEventListener('click', () => {
+    copy([
+      $('#pH').textContent, $('#pS').textContent, '',
+      '- ' + $('#pB1').textContent, '- ' + $('#pB2').textContent, '- ' + $('#pB3').textContent, '',
+      '$7. One time.', 'GET IT NOW', 'Instant download. Use it in the next 10 minutes.'
+    ].join('\n'), '#copySalesOk');
+  });
+  $('#copyTy').addEventListener('click', () => {
+    copy('Most people who get this also use ' + $('#tA').textContent + ', because it does ' + $('#tB').textContent + ' for you. ' + $('#tC').textContent, '#copyTyOk');
+  });
+
+  updateAudit(); updateSales(); updateTy();
+}
+</script>
+</body>
+</html>

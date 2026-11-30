@@ -136,6 +136,27 @@
       "delivery_url": "/r/clip-factory/",
       "next_label": "Want to get paid for video work? See The Overlay Agency",
       "next_url": "/overlay-agency/"
+    },
+    {
+      "slug": "flip-kit",
+      "title": "The Freebie-to-$7 Flip Kit",
+      "tag": "Free kit",
+      "headline": "Your Free PDF Isn't Building a Buyer List. Flip It Into a $7 Product This Week.",
+      "sub": "The 9-step kit I use to turn a dead freebie into a small paid product, with a one-page sales page and the thank-you page sentence that points buyers to your affiliate offer.",
+      "bullets": [
+        "The 2-minute Freebie Audit that tells you if your list is collectors or buyers (and the 3 freebies you should never try to sell)",
+        "The fill-in-the-blank Flip Formula plus a one-page $7 sales page template you can finish tonight",
+        "The exact thank-you page sentence and 5 buyer emails that walk new buyers to your affiliate offer"
+      ],
+      "cta": "Send Me The Flip Kit",
+      "card_blurb": "Turn a freebie nobody buys from into a $7 product, with the sales page and buyer emails.",
+      "form_token": "d67baf65ef9e5a82f2882050c4737fbeb76ac2afd2242d29",
+      "thanks_headline": "Check your inbox. The Flip Kit is on its way.",
+      "thanks_body": "It should land in a minute or two. If it doesn't, check Promotions or Spam and move it to your main inbox.",
+      "delivery_label": "Open The Flip Kit",
+      "delivery_url": "/r/flip-kit/",
+      "next_label": "Need a home for your $7 product? See the One-Chat Launchpad",
+      "next_url": "/launchpad/"
     }
   ],
   "hub": {
