@@ -275,7 +275,7 @@ for o in offers:
     if o.get("upsell"):
         u = next(x for x in offers if x["slug"] == o["upsell"])
         up = f'<div class="formbox" style="margin-top:40px"><span class="mono">Next step, when you are ready</span><h3 style="color:#0e0e0e">{e(u["title"])}</h3><p>{e(u["sub"])}</p><p style="margin-top:14px"><a class="btn" href="/{u["slug"]}/">See the {e(u["title"])} ({e(u["price"])})</a></p></div>'
-    wbody = f"""<section class="res"><div class="wrap narrow"><span class="mono">Thank you</span><h1>{e(o['welcome_title'])}</h1><p class="sub">Bookmark this page. Dodo also emailed you a link to it.</p>{inner}{up}<p class="foot">Questions? Reply to any email from Rob.</p></div></section>"""
+    wbody = f"""<section class="res"><div class="wrap narrow"><span class="mono">Thank you</span><h1>{e(o['welcome_title'])}</h1><p class="sub">Bookmark this page. Dodo also emailed you a link to it.</p>{inner}{up}<p class="foot">{e(o.get('support_line', 'Questions? Reply to any email from Rob.'))}</p></div></section>"""
     (w / "index.html").write_text(layout(f"{o['welcome_title']} | Rob Reece", "Your purchase.", wbody, f"/welcome/{o['welcome_token']}/", noindex=True))
 
 import links
