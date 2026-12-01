@@ -4,6 +4,7 @@
 
 ## Free tools
 - [The First-Sale Cheat Sheet](https://robcreece.com/first-sale/): Seven steps from nothing to sell to your first buyer, on one page.
+- [The First Sale Blueprint](https://robcreece.com/first-sale-blueprint/): Five short chapters on getting your first sale, with offer and post builders.
 - [The Robot Tells](https://robcreece.com/robot-tells/): 12 tells that scream 'AI wrote this', each with a 30-second fix.
 - [The AI Word List](https://robcreece.com/ai-word-list/): The words that move people to reply, call, or buy, with examples.
 - [The One-Prompt Website](https://robcreece.com/one-prompt-website/): One prompt that builds a free website and signup page with Claude.

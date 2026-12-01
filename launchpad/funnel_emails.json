@@ -203,5 +203,17 @@
     "body": "Last email about the flip, then I'll leave you alone on it.\n\nThree mistakes I see all the time:\n\n1. Pricing it at zero \"just for launch.\" That's a freebie with extra steps. Charge from day one.\n2. Making it big. If it took you more than a weekend, it's too big for $7.\n3. Mixing your lists. Keep buyers separate, so you always know who paid.\n\nThen post it where you posted the freebie. \"It's $7, link in comments, saves you a week.\" Fewer people will take you up on it. That's the point. Count purchases, not comments.\n\nThe kit: {SITE}/r/flip-kit/\nPDF Profits, still $7: {SITE}/pdf-profits/\n\nWhat are you flipping? Hit reply. One line.\n\nRob"
    }
   ]
+ },
+ "first_sale_blueprint_series": {
+  "name": "The First Sale Blueprint - delivery",
+  "trigger": "Added to audience: First Sale Blueprint Leads",
+  "emails": [
+   {
+    "day": 0,
+    "send": "right after opt-in",
+    "subject": "The First Sale Blueprint (your copy)",
+    "body": "Here it is: {SITE}/r/first-sale-blueprint/\n\nFive short chapters. About 10 minutes.\n\nDon't just read it. Do the exercise in Chapter 2. Write down three problems you've lived through and pick the one that hurts most. The offer builder in Chapter 3 takes it from there.\n\nOne favor. Hit reply and tell me the pain you picked. One line is fine. It tells your inbox I'm a real person, so my emails land where you'll see them. And I'll tell you straight if it's a good first product.\n\nRob"
+   }
+  ]
  }
 }
