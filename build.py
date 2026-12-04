@@ -278,6 +278,9 @@ for o in offers:
     wbody = f"""<section class="res"><div class="wrap narrow"><span class="mono">Thank you</span><h1>{e(o['welcome_title'])}</h1><p class="sub">Bookmark this page. Dodo also emailed you a link to it.</p>{inner}{up}<p class="foot">{e(o.get('support_line', 'Questions? Reply to any email from Rob.'))}</p></div></section>"""
     (w / "index.html").write_text(layout(f"{o['welcome_title']} | Rob Reece", "Your purchase.", wbody, f"/welcome/{o['welcome_token']}/", noindex=True))
 
+import salespage
+salespage.build(dist, offers, site)  # standalone no-menu sales letter at /pdf/
+
 import links
 import blog, videos, links
 blog_urls = blog.build(root, dist, layout, magnets, form_block, site, cfg.get("offers", []))
