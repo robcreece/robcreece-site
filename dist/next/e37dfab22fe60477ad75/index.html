@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your order is in: one more thing | Rob Reece</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0908;--ink2:#17120E;--paper:#F6F0E3;--paper2:#EDE3CD;--text:#1C1713;--soft:#5B5046;--blood:#7A1E14;--ember:#A8281A;--rope:#B8864A;--hl:#F3DC8A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font:20px/1.65 'EB Garamond',Georgia,serif;-webkit-font-smoothing:antialiased}
+.letter{max-width:760px;margin:0 auto;background:var(--paper);padding:56px 56px 40px;box-shadow:0 0 60px rgba(0,0,0,.5)}
+@media(max-width:700px){body{font-size:19px}.letter{padding:34px 22px 28px}}
+.pre{font-family:'Oswald',Impact,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:var(--blood);text-align:center;margin-bottom:18px}
+h1{font-family:'Oswald',Impact,sans-serif;font-weight:700;font-size:clamp(32px,5.4vw,50px);line-height:1.08;text-align:center;color:var(--ink);letter-spacing:.005em;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--blood)}
+.sub{font-size:clamp(20px,2.6vw,24px);line-height:1.45;text-align:center;color:var(--soft);font-style:italic;max-width:620px;margin:0 auto 30px}
+h2{font-family:'Oswald',Impact,sans-serif;font-weight:700;font-size:clamp(25px,3.6vw,32px);line-height:1.15;color:var(--blood);text-align:center;margin:46px 0 18px}
+p{margin:0 0 18px}
+strong{color:var(--ink)}
+.hl{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 2px}
+.big{font-size:1.12em;font-weight:600;color:var(--ink)}
+ul.ticks{list-style:none;margin:6px 0 22px}
+ul.ticks li{position:relative;padding-left:34px;margin-bottom:14px}
+ul.ticks li:before{content:"\2714";position:absolute;left:4px;top:0;color:var(--blood);font-weight:700}
+ul.nos{list-style:none;margin:6px 0 22px}
+ul.nos li{position:relative;padding-left:34px;margin-bottom:12px}
+ul.nos li:before{content:"\2716";position:absolute;left:5px;top:0;color:var(--soft)}
+.cover{width:190px;height:250px;margin:0 auto 30px;background:var(--ink);color:#EEE4D1;border-left:10px solid var(--blood);box-shadow:8px 10px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;justify-content:space-between;padding:22px 18px;text-align:left}
+.cover b{font-family:'Oswald',Impact,sans-serif;font-size:34px;line-height:1;text-transform:uppercase;letter-spacing:.02em}
+.cover small{font-size:13px;line-height:1.35;color:#C8B896}
+.cover i{font-family:'Oswald',Impact,sans-serif;font-style:normal;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rope)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 24px}
+@media(max-width:600px){.compare{grid-template-columns:1fr}}
+.compare div{border:2px solid var(--paper2);background:#fff;padding:16px 18px;font-size:18px;line-height:1.45}
+.compare div.good{border-color:var(--blood)}
+.compare span{display:block;font-family:'Oswald',Impact,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
+.compare .good span{color:var(--blood)}
+.buy{text-align:center;margin:30px 0 34px}
+.btn{display:inline-block;width:100%;max-width:520px;background:var(--blood);color:#fff;font-family:'Oswald',Impact,sans-serif;font-weight:700;font-size:clamp(20px,3vw,25px);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:20px 24px;border-radius:6px;border-bottom:5px solid #4A110A;box-shadow:0 6px 18px rgba(122,30,20,.28);transition:background .2s,transform .1s}
+.btn:hover{background:var(--ember)}
+.btn:active{transform:translateY(2px);border-bottom-width:3px}
+.btn small{display:block;font-family:'EB Garamond',Georgia,serif;font-weight:400;font-size:15px;letter-spacing:0;text-transform:none;opacity:.9;margin-top:4px}
+.under{display:block;font-size:15px;color:var(--soft);margin-top:10px}
+.offer{border:3px dashed var(--blood);background:#fff;padding:30px 26px;margin:40px 0 30px;text-align:center}
+.offer .name{font-family:'Oswald',Impact,sans-serif;font-weight:700;text-transform:uppercase;font-size:24px;color:var(--ink)}
+.offer .price{font-family:'Oswald',Impact,sans-serif;font-weight:700;font-size:64px;line-height:1;color:var(--blood);margin:10px 0 6px}
+.offer p{font-size:18px;color:var(--soft);margin-bottom:6px}
+.offer .buy{margin:22px 0 0}
+.guar{display:flex;gap:20px;align-items:center;background:var(--paper2);padding:24px;margin:0 0 30px}
+.seal{flex:0 0 96px;height:96px;border-radius:50%;background:var(--blood);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Oswald',Impact,sans-serif;text-transform:uppercase;text-align:center;line-height:1;box-shadow:0 0 0 4px var(--paper2),0 0 0 6px var(--blood)}
+.seal b{font-size:30px}.seal small{font-size:11px;letter-spacing:.12em;margin-top:3px}
+.guar p{margin:0;font-size:18px}
+@media(max-width:560px){.guar{flex-direction:column;text-align:center}}
+.faq h3{font-family:'Oswald',Impact,sans-serif;font-weight:600;font-size:21px;color:var(--ink);margin:22px 0 6px}
+.faq p{font-size:19px}
+.sig{display:flex;gap:16px;align-items:center;margin:34px 0 24px}
+.sig img{width:68px;height:68px;border-radius:50%;object-fit:cover;filter:grayscale(.2)}
+.sig b{font-family:'Oswald',Impact,sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);display:block;line-height:1.1}
+.sig span{font-size:16px;color:var(--soft)}
+.ps{border-top:1px solid var(--paper2);padding-top:22px}
+.legal{max-width:760px;margin:0 auto;padding:22px 20px 40px;text-align:center;font:13px/1.6 Georgia,serif;color:#8a7d6c}
+.legal a{color:#8a7d6c}
+
+.topbar{background:var(--ink2);color:#EEE4D1;text-align:center;font:17px/1.5 'EB Garamond',Georgia,serif;padding:14px 18px}
+.topbar a{color:var(--hl);font-weight:600}
+.skip{text-align:center;margin:-12px 0 30px;font-size:17px}
+.skip a{color:var(--soft)}
+</style>
+</head><body>
+<div class="topbar">Your order went through. Your PDF Profits guide is ready: <a href="/welcome/4b5caf8af71795e4843a/">open it here</a>. Dodo emailed you the link too.</div>
+<main class="letter">
+<p class="pre">Wait. One thing before you go read it.</p>
+<h1>You Just Bought the How-To. <em>Want Me to Just Build the Thing?</em></h1>
+<p>Thanks for grabbing PDF Profits. It shows you how to turn what people already search for into a small PDF that sells. Read it tonight and you'll know the whole method.</p>
+<p>Here's the honest part. Most people who buy a guide like this never finish the PDF.</p>
+<p>Not because it's hard. Because evenings disappear. Kids, work, dinner, and the notes sit in a folder called "someday."</p>
+<p>So here's a one-time offer you'll only see on this page:</p>
+<p class="big" style="text-align:center"><span class="hl">I'll build your first PDF for you. $197.</span></p>
+<p>You answer one form, about 20 minutes, no calls. You pick your delivery date. On that date you get:</p>
+<ul class="ticks">
+<li><strong>Your finished PDF</strong> with your name on it, written from what you know</li>
+<li><strong>The do-it-now piece:</strong> a checklist, template, tracker or planner</li>
+<li><strong>A cover plus 3 mockup images</strong> for your listing and posts</li>
+<li><strong>Your sales page copy</strong> and an Etsy or Gumroad listing</li>
+<li><strong>A price recommendation</strong></li>
+<li><strong>3 Facebook posts and DM scripts</strong> to start selling it</li>
+<li><strong>A click-by-click upload guide</strong></li>
+<li><strong>One round of changes</strong></li>
+</ul>
+<p>You bring what you know. I do the sorting, the writing and the making it look worth paying for.</p>
+<div class="buy"><a class="btn" href="https://checkout.dodopayments.com/buy/pdt_0NtLGGbGnuT1SYceR8GqP?quantity=1&amp;redirect_url=https%3A%2F%2Fapp.360onboard.com%2Fc%2Fp_0ab82ad5cac34c57">Yes, build my PDF for $197<small>One-time payment. You pick the delivery date.</small></a></div>
+<p class="skip"><a href="/welcome/4b5caf8af71795e4843a/">No thanks, I'll build it myself. Take me to my guide.</a></p>
+<h2>What It's Not</h2>
+<p>A promise of sales. I build the product and hand you the selling kit. Getting it in front of people is still your job, and the guide you just bought shows you how.</p>
+<h2>Why It's Limited</h2>
+<p>I build every one by hand, so I cap it at 50 a week. When a week fills up, the next open date is the following week.</p>
+<div class="offer">
+<div class="name">Your First PDF, Built For You</div>
+<div class="price">$197</div>
+<p>One-time payment. No subscription.</p>
+<p>Answer one form. Pick your date. Get the finished product and the selling kit.</p>
+<div class="buy"><a class="btn" href="https://checkout.dodopayments.com/buy/pdt_0NtLGGbGnuT1SYceR8GqP?quantity=1&amp;redirect_url=https%3A%2F%2Fapp.360onboard.com%2Fc%2Fp_0ab82ad5cac34c57">Yes, Build My PDF<small>Secure checkout by Dodo Payments</small></a></div>
+</div>
+<div class="guar"><div class="seal"><b>On</b><small>Time or<br>Refund</small></div><p>If I haven't delivered by your date, you get every dollar back. If I can't take your topic (for example medical, legal, or anything I'd have to make up), I'll tell you within 48 hours and refund you. Questions? Email robcreece@gmail.com.</p></div>
+<p class="skip"><a href="/welcome/4b5caf8af71795e4843a/">No thanks, I'll build it myself. Take me to my guide.</a></p>
+<div class="sig"><img src="/assets/rob.jpg" alt="Rob Reece"><div><b>Rob Reece</b><span>Helping broke beginners get their first online sale</span></div></div>
+</main>
+<p class="legal">&copy; 2026 5 Solas Marketing. Rob Reece. Checkout is handled by Dodo Payments. No income or sales are guaranteed.<br>
+<a href="/refunds/">Refund Policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/earnings-disclaimer/">Earnings Disclaimer</a> &middot; <a href="/contact/">Contact</a></p>
+</body></html>

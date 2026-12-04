@@ -11,7 +11,7 @@ SLUG_OUT = "pdf-profits"  # canonical address; /pdf/ is a short alias
 
 
 def checkout_url(o, site):
-    r = f"{site.get('checkout_return_base', site['domain'])}/welcome/{o['welcome_token']}/"
+    r = f"{site.get('checkout_return_base', site['domain'])}" + (o.get("return_path") or f"/welcome/{o['welcome_token']}/")
     return f"https://checkout.dodopayments.com/buy/{o['product_id']}?quantity=1&redirect_url={quote(r, safe='')}"
 
 

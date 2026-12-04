@@ -490,7 +490,8 @@
       "welcome_title": "Your copy of PDF Profits",
       "upsell": null,
       "funnel_only": true,
-      "foot": "This is a guide for informational purposes. No sales or income are guaranteed."
+      "foot": "This is a guide for informational purposes. No sales or income are guaranteed.",
+      "return_path": "/next/e37dfab22fe60477ad75/"
     }
   ]
 }

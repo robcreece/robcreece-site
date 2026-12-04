@@ -208,7 +208,7 @@ def prompt_box(txt, pid):
     return f'<pre class="promptbox" id="{pid}">{e(txt)}</pre><p><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById(\'{pid}\').innerText);this.textContent=\'Copied\'">Copy the prompt</button></p>'
 for o in offers:
     def buy_url(arm=None):
-        r = f"{site.get('checkout_return_base', site['domain'])}/welcome/{o['welcome_token']}/" + (f"?arm={arm}" if arm else "")
+        r = f"{site.get('checkout_return_base', site['domain'])}" + (o.get("return_path") or f"/welcome/{o['welcome_token']}/") + (f"?arm={arm}" if arm else "")
         u = f"https://checkout.dodopayments.com/buy/{o['product_id']}?quantity=1&redirect_url={quote(r, safe='')}"
         return u + (f"&metadata_arm={arm}&metadata_funnel={o['slug']}" if arm else "")
     buy = buy_url()
@@ -280,6 +280,8 @@ for o in offers:
 
 import salespage
 salespage.build(dist, offers, site)  # no-menu sales letter replaces /pdf-profits/ (also at /pdf/)
+import dfyoto
+dfyoto.build(dist, offers, site)  # $7 -> $197 DFY thank-you/OTO page at /next/<token>/
 
 import links
 import blog, videos, links
@@ -295,7 +297,7 @@ try:
 except Exception:
     LASTMOD = datetime.date.today().isoformat()
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bingbot", "Googlebot"]
-priv = "Disallow: /thanks/\nDisallow: /r/\nDisallow: /welcome/\nDisallow: /buy/\n"
+priv = "Disallow: /thanks/\nDisallow: /r/\nDisallow: /welcome/\nDisallow: /buy/\nDisallow: /next/\n"
 robots = "User-agent: *\nAllow: /\n" + priv + "\n" + "".join(f"User-agent: {b_}\nAllow: /\n{priv}\n" for b_ in AI_BOTS) + f"Sitemap: {site['domain']}/sitemap.xml\n"
 (dist / "robots.txt").write_text(robots)
 urls = ["/"] + blog_urls + video_urls + legal_urls + [f"/{m['slug']}/" for m in magnets] + [f"/{o['slug']}/" for o in offers if not o.get('funnel_only')]
