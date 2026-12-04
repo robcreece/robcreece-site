@@ -1,13 +1,13 @@
 """Standalone, distraction-free sales letter for PDF Profits.
 
 No site menu, no marquee, no footer navigation. One offer, one checkout.
-Built at /pdf/ (noindex until Rob approves it as the traffic page).
+Replaces the /pdf-profits/ sales page (approved by Rob Dec 3); /pdf/ serves the same page.
 """
 import html
 from urllib.parse import quote
 
 e = html.escape
-SLUG_OUT = "pdf"  # robcreece.com/pdf/
+SLUG_OUT = "pdf-profits"  # canonical address; /pdf/ is a short alias
 
 
 def checkout_url(o, site):
@@ -189,6 +189,8 @@ def build(dist, offers, site):
     o = next((x for x in offers if x["slug"] == "pdf-profits"), None)
     if not o:
         return
-    d = dist / SLUG_OUT
-    d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(render(o, site))
+    page = render(o, site)
+    for slug in (SLUG_OUT, "pdf"):
+        d = dist / slug
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(page)

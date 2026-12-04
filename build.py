@@ -279,7 +279,7 @@ for o in offers:
     (w / "index.html").write_text(layout(f"{o['welcome_title']} | Rob Reece", "Your purchase.", wbody, f"/welcome/{o['welcome_token']}/", noindex=True))
 
 import salespage
-salespage.build(dist, offers, site)  # standalone no-menu sales letter at /pdf/
+salespage.build(dist, offers, site)  # no-menu sales letter replaces /pdf-profits/ (also at /pdf/)
 
 import links
 import blog, videos, links
