@@ -188,7 +188,7 @@ def render(o, site):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(o['sub'])}"><meta property="og:type" content="website"><meta property="og:url" content="{site['domain']}/{SLUG_OUT}/"><meta property="og:image" content="{site['domain']}/assets/rob.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<style>{CSS}</style>
+<style>{CSS}body{{background:#DCCFB6}}.letter{{box-shadow:0 0 40px rgba(60,40,20,.18)}}</style>
 </head><body>{body}</body></html>"""
 
 
