@@ -103,6 +103,10 @@ def render(o, site):
 <p>Almost everything is free somewhere. Meal plans. Budget tips. Puppy training. Cold email templates. It's all on YouTube, buried in a 47-minute video with a nine-minute sponsor read.</p>
 <p>And people still hand over $7 for a clean PDF that puts the useful parts in order and tells them what to do tonight.</p>
 <p>That's the whole business. Find what people already search for. Organize it better than the free stuff does. Sell it small.</p>
+<h2>No Followers? Start There.</h2>
+<p>"I don't have an audience" is the number one reason people never start. Here's the backwards part: the product is what gets you the audience.</p>
+<p>Your buyers are already asking questions every day, in Facebook groups, under YouTube videos and in the comments on this week's news. Answer them in plain words, five times a day. Give one free page of your PDF to anyone who comments a keyword. That's how followers turn into leads, and leads turn into $7 sales.</p>
+<p>PDF Profits shows you how to make the PDF <em>and</em> how to get it seen, with no ads.</p>
 
 <h2>You Don't Have to Be the Top Expert</h2>
 <p>You have to be the person who did the sorting. Who put the steps in order, added what they know, and made it usable in 30 minutes.</p>
@@ -123,10 +127,13 @@ def render(o, site):
 <li><strong>The four-test topic check.</strong> Pick a PDF people already buy, so you don't spend a weekend on something nobody wants.</li>
 <li><strong>The five-minute demand check</strong> on Etsy and Gumroad, plus the one place buyers tell you what to put in yours (hint: the 3-star reviews).</li>
 <li><strong>How to gather raw material without copying anyone,</strong> and the exact line not to cross, so the product is yours to sell.</li>
-<li><strong>Four copy-and-paste AI prompts</strong> that work in free ChatGPT, Claude or Gemini: notes into a PDF, the do-it-now template, your sales page and 15 topic ideas in your niche.</li>
+<li><strong>Six copy-and-paste AI prompts</strong> that work in free ChatGPT, Claude or Gemini: notes into a PDF, the do-it-now template, your sales page, 15 topic ideas in your niche, a full day of posts from your buyers' own questions, and this week's news turned into posts.</li>
 <li><strong>The ten-minute design pass</strong> that makes a PDF look worth paying for, with free Canva, Gamma or Google Docs.</li>
 <li><strong>How to price and list it</strong> like a result, not a file, and where to sell it.</li>
 <li><strong>Four ways to get your first sales without ads:</strong> short videos, groups, your own profile and a free sampler.</li>
+<li><strong>The Facebook and YouTube system for getting followers and leads from zero.</strong> Find the questions your market already asks, in their exact words. Write every post from three angles: the problem, who they are, and who they want to become. Turn this week's news into threads people actually read.</li>
+<li><strong>The 5-posts-a-day schedule</strong> that takes about 45 minutes, because every idea gets used more than once: text posts, threads, Reels, YouTube Shorts and one long YouTube video a week.</li>
+<li><strong>The comment-to-DM steps</strong> that turn a follower into a lead and a lead into a buyer, plus the 30-minute daily routine that gets strangers to find you.</li>
 <li><strong>The 30-day plan for three PDFs and a $27 bundle,</strong> one day at a time, so you always know what to do tomorrow.</li>
 </ul>
 
@@ -150,7 +157,7 @@ def render(o, site):
 <div class="name">PDF Profits</div>
 <div class="price">{price}</div>
 <p>One-time payment. No subscription.</p>
-<p>The full guide, the four prompts and the 30-day plan, on your own page and as a PDF.</p>
+<p>The full guide, the six prompts, the Facebook and YouTube posting system and the 30-day plan, on your own page and as a PDF.</p>
 {button("Get Instant Access for $7", "Secure checkout by Dodo Payments")}
 </div>
 
