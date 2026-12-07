@@ -449,7 +449,7 @@
       "price": "$7",
       "tag": "$7 guide",
       "headline": "Turn What People Already Search For Into Small PDFs That Sell",
-      "sub": "A short, step-by-step guide to picking a PDF topic people pay for, building it with AI in your own words, listing it for $7, and getting it seen on Facebook and YouTube with no ads. Your first one listed in 24 hours. Three in 30 days.",
+      "sub": "A short guide to picking a PDF people already search for, building it with AI in your own words, listing it for $7 and getting it seen. No ads. No audience. First one listed in 24 hours.",
       "product_id": "pdt_0Nt2pMzb8kgY34IPI3QKn",
       "welcome_token": "4b5caf8af71795e4843a",
       "button": "Get PDF Profits for $7",
@@ -469,8 +469,9 @@
         "A place to sell it, like Etsy, Gumroad or your own checkout. Their fees are theirs."
       ],
       "not_for": [
-        "Anyone who wants a promise of income. Nobody honest can give you one.",
-        "Anyone looking to copy other people's content and resell it. This guide shows you how to make your own."
+        "Anyone who needs an income promise before they'll try something. I don't have one. Nobody honest does.",
+        "Anyone who wants to copy other people's content and resell it. Go do that without my help.",
+        "Idea collectors. If this is headed for the screenshot folder, keep your $7."
       ],
       "faq": [
         [
@@ -483,14 +484,10 @@
         ],
         [
           "I don't have any followers. Will this work for me?",
-          "That's who it's written for. The guide shows you how to find the questions your buyers already ask on Facebook and YouTube, answer them every day, and turn followers into leads with a free page of your PDF. No ads needed."
-        ],
-        [
-          "Does it guarantee sales?",
-          "No. It gives you the method, the prompts and the plan. What sells depends on your topic, your effort and your market."
+          "That's who it's written for. The guide shows you how to find the questions your buyers already ask on Facebook and YouTube and how to turn the people who answer into leads. No ads needed."
         ]
       ],
-      "guarantee": "30-day guarantee: if the guide isn't useful to you, email robcreece@gmail.com within 30 days and you get your $7 back. No hoops.",
+      "guarantee": "You get 30 days. If the guide isn't useful to you, email robcreece@gmail.com and I'll send your $7 back. I won't ask why. Life's too short to argue over seven dollars.",
       "support_line": "Questions? Email robcreece@gmail.com.",
       "welcome_title": "Your copy of PDF Profits",
       "upsell": null,

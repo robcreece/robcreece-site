@@ -16,6 +16,7 @@ shutil.copy(root / "assets/style.css", dist / "assets/style.css")
 shutil.copy(root / "assets/rob.jpg", dist / "assets/rob.jpg")
 import glob as _g
 for _p in _g.glob(str(root / "assets/product-*.png")): shutil.copy(_p, dist / "assets" / Path(_p).name)
+for _p in _g.glob(str(root / "assets/proof-*.jpg")): shutil.copy(_p, dist / "assets" / Path(_p).name)
 
 e = html.escape
 

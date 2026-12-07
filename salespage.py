@@ -95,6 +95,14 @@ def render(o, site):
 <div class="cover" aria-hidden="true"><i>Rob Reece</i><b>PDF<br>Profits</b><small>Pick it. Build it with AI. List it for $7.</small></div>
 {button()}
 
+<p>On March 19th my phone would not shut up.</p>
+<p>Buzz. "Sale notification." Buzz. Another one. Seven by the end of the day.</p>
+<figure class="proof"><img src="/assets/proof-sales.jpg" alt="Four ThriveCart sale notifications dated March 19, each for a $7.00 payment" width="900" height="776" loading="lazy"><figcaption>March 19th. Four of that day's seven.</figcaption></figure>
+<p>Seven orders. Most of them seven bucks.</p>
+<p>Go ahead and laugh. Seven-dollar sales won't buy a Lambo. At my house they barely cover pizza night. I've got six kids still at home.</p>
+<p>But look at what didn't happen that day.</p>
+<p>I didn't run a webinar. I didn't get on one sales call. I didn't spend a dime on ads. I've never gotten a paid ad to work in my life. I sold a small PDF with free posts, and strangers paid for it. That was it.</p>
+<p>Meanwhile...</p>
 <p>You've watched the videos. You've grabbed the freebies. You've got a folder of screenshots called "business ideas."</p>
 <p>And you still haven't sold a single thing online.</p>
 <p>Not because you're lazy. Because every guru says you need a funnel, a course, a membership and a "personal brand" before you're allowed to sell a $7 anything.</p>
@@ -102,11 +110,16 @@ def render(o, site):
 <p class="big">People don't pay for information. <span class="hl">They pay for organization.</span></p>
 <p>Almost everything is free somewhere. Meal plans. Budget tips. Puppy training. Cold email templates. It's all on YouTube, buried in a 47-minute video with a nine-minute sponsor read.</p>
 <p>And people still hand over $7 for a clean PDF that puts the useful parts in order and tells them what to do tonight.</p>
-<p>That's the whole business. Find what people already search for. Organize it better than the free stuff does. Sell it small.</p>
-<h2>No Followers? Start There.</h2>
-<p>"I don't have an audience" is the number one reason people never start. Here's the backwards part: the product is what gets you the audience.</p>
-<p>Your buyers are already asking questions every day, in Facebook groups, under YouTube videos and in the comments on this week's news. Answer them in plain words, five times a day. Give one free page of your PDF to anyone who comments a keyword. That's how followers turn into leads, and leads turn into $7 sales.</p>
-<p>PDF Profits shows you how to make the PDF <em>and</em> how to get it seen, with no ads.</p>
+<p>Which leaves two questions.</p>
+<p>Which PDF? Pick wrong and you burn a weekend building something nobody wants.</p>
+<p>And how does anybody find it when you've got no followers?</p>
+<p>The guide answers both.</p>
+
+<h2>No Followers? Good.</h2>
+<p>"I don't have an audience" is the number one reason people never start. It's also backwards. The product is what gets you the audience.</p>
+<p>Facebook now shows posts to people who have never heard of you. Write the right kind of post and strangers find it. One I wrote this way pulled 198 comments and 64,000 views in its first two days.</p>
+<figure class="proof"><img src="/assets/proof-post.jpg" alt="A Facebook post by Rob Reece with the text blurred, showing 77 likes, 198 comments, 25 shares and 64K views after two days" width="900" height="508" loading="lazy"><figcaption>Topic blurred. The numbers aren't.</figcaption></figure>
+<p>The guide shows you what kind of post that is. It shows you where to get the words for it (you don't write them, your buyers already did). And it shows you what to say when a stranger comments.</p>
 
 <h2>You Don't Have to Be the Top Expert</h2>
 <p>You have to be the person who did the sorting. Who put the steps in order, added what they know, and made it usable in 30 minutes.</p>
@@ -124,17 +137,18 @@ def render(o, site):
 
 <h2>What's Inside PDF Profits</h2>
 <ul class="ticks">
-<li><strong>The four-test topic check.</strong> Pick a PDF people already buy, so you don't spend a weekend on something nobody wants.</li>
-<li><strong>The five-minute demand check</strong> on Etsy and Gumroad, plus the one place buyers tell you what to put in yours (hint: the 3-star reviews).</li>
-<li><strong>How to gather raw material without copying anyone,</strong> and the exact line not to cross, so the product is yours to sell.</li>
-<li><strong>Six copy-and-paste AI prompts</strong> that work in free ChatGPT, Claude or Gemini: notes into a PDF, the do-it-now template, your sales page, 15 topic ideas in your niche, a full day of posts from your buyers' own questions, and this week's news turned into posts.</li>
-<li><strong>The ten-minute design pass</strong> that makes a PDF look worth paying for, with free Canva, Gamma or Google Docs.</li>
-<li><strong>How to price and list it</strong> like a result, not a file, and where to sell it.</li>
-<li><strong>Four ways to get your first sales without ads:</strong> short videos, groups, your own profile and a free sampler.</li>
-<li><strong>The Facebook and YouTube system for getting followers and leads from zero.</strong> Find the questions your market already asks, in their exact words. Write every post from three angles: the problem, who they are, and who they want to become. Turn this week's news into threads people actually read.</li>
-<li><strong>The 5-posts-a-day schedule</strong> that takes about 45 minutes, because every idea gets used more than once: text posts, threads, Reels, YouTube Shorts and one long YouTube video a week.</li>
-<li><strong>The comment-to-DM steps</strong> that turn a follower into a lead and a lead into a buyer, plus the 30-minute daily routine that gets strangers to find you.</li>
-<li><strong>The 30-day plan for three PDFs and a $27 bundle,</strong> one day at a time, so you always know what to do tomorrow.</li>
+<li><strong>Four tests a topic must pass before you build anything.</strong> Fail one and you've made a PDF for nobody. <span class="pg">(Page 1)</span></li>
+<li><strong>The one place buyers tell you, in writing, exactly what to put in your PDF.</strong> It's not the 5-star reviews, and almost nobody reads it. <span class="pg">(Page 2)</span></li>
+<li><strong>The line you can't cross when you use other people's material.</strong> Cross it and the product isn't yours to sell. <span class="pg">(Page 2)</span></li>
+<li><strong>The ten-minute design pass</strong> that makes a PDF look worth paying for, using free tools. <span class="pg">(Page 3)</span></li>
+<li><strong>Why "Dog Training PDF" dies on the shelf</strong> while the same file with a different name sells, and how to name yours. <span class="pg">(Page 4)</span></li>
+<li><strong>Where to find the exact words your buyers use,</strong> for free, so your posts sound like the inside of their head. <span class="pg">(Page 5)</span></li>
+<li><strong>The three angles to write any post from.</strong> Most people only use the first one, which is why their posts sound like everybody else's. <span class="pg">(Page 6)</span></li>
+<li><strong>How to turn this week's news into a post people read all the way down,</strong> without becoming a news guy. <span class="pg">(Page 6)</span></li>
+<li><strong>How to post 5 times a day without writing 5 things.</strong> Most people quit posting because they do this part backwards. <span class="pg">(Page 7)</span></li>
+<li><strong>What to say when a stranger comments,</strong> word for word, and the one follow-up to send before you leave them alone. <span class="pg">(Page 8)</span></li>
+<li><strong>The 30-day plan for three PDFs and a bundle,</strong> one day at a time, so you always know what to do tomorrow. <span class="pg">(Page 9)</span></li>
+<li><strong>Six copy-and-paste AI prompts</strong> for free ChatGPT, Claude or Gemini. They turn your notes into the PDF, the sales page and a full day of posts. <span class="pg">(Pages 9 to 11)</span></li>
 </ul>
 
 <h2>All You Need</h2>
@@ -148,10 +162,11 @@ def render(o, site):
 {''.join(f'<li>{e(x)}</li>' for x in o['not_for'])}
 </ul>
 
-<h2>My Honest Pitch</h2>
-<p>I'm not going to tell you this makes you rich. I don't know your niche, your effort or your market, and anybody who says they do is selling you something bigger than a $7 PDF.</p>
-<p>Here's what I can tell you. For {price} you get the method, the prompts and a plan, and by Day 3 of that plan you'll have a product listed for sale or know exactly which step you're stuck on.</p>
-<p>That's less than the lunch you'll eat while you read it.</p>
+<h2>The Pitch</h2>
+<p>It's {price}.</p>
+<p>It won't make you rich. It's a $7 guide about making $7 PDFs. March 19th was my day, not a promise about yours. What you sell depends on your topic, your effort and your market.</p>
+<p>Here's what I will say. Follow the plan, and by Day 3 you'll have a product listed for sale, or you'll know exactly which step you're stuck on.</p>
+<p>Most people who've been "researching" for a year can't say either one.</p>
 
 <div class="offer">
 <div class="name">PDF Profits</div>
@@ -171,7 +186,7 @@ def render(o, site):
 <div class="sig"><img src="/assets/rob.jpg" alt="Rob Reece"><div><b>Rob Reece</b><span>Helping broke beginners get their first online sale</span></div></div>
 
 <div class="ps">
-<p><strong>P.S.</strong> If you skimmed to the bottom, here's the whole thing in three lines. People pay for organized help. The tools to make it are free. The guide is {price}, and if it isn't useful you get your money back.</p>
+<p><strong>P.S.</strong> Remember the one place buyers tell you, in writing, exactly what to put in your PDF? It's free. It takes five minutes to check. Most sellers never look there. It's on page 2.</p>
 </div>
 {button("Yes, I Want PDF Profits for $7", "30-day money-back guarantee")}
 </main>
@@ -188,7 +203,7 @@ def render(o, site):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(o['sub'])}"><meta property="og:type" content="website"><meta property="og:url" content="{site['domain']}/{SLUG_OUT}/"><meta property="og:image" content="{site['domain']}/assets/rob.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<style>{CSS}body{{background:#DCCFB6}}.letter{{box-shadow:0 0 40px rgba(60,40,20,.18)}}</style>
+<style>{CSS}body{{background:#DCCFB6}}.letter{{box-shadow:0 0 40px rgba(60,40,20,.18)}}.proof{{margin:30px auto;max-width:460px}}.proof img{{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #d8cdb8;box-shadow:0 6px 22px rgba(60,40,20,.18)}}.proof figcaption{{text-align:center;font-style:italic;font-size:16px;color:#7a6e5e;margin-top:10px}}.pg{{color:#7a6e5e;font-style:italic;white-space:nowrap}}</style>
 </head><body>{body}</body></html>"""
 
 
