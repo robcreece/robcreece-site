@@ -66,12 +66,13 @@ PAGES = {
 <ul>
 <li>The Launchpad and anything bought with it: 30 days. Follow the steps in the Click Guide. If you do not end up with a live site, reply to any email from me within 30 days of buying and I will refund you in full. No hoops.</li>
 <li>The Overlay Agency: 30 days. If the guide is not useful to you, reply to any email from me within 30 days.</li>
+<li>First Shift, Boss Talk and Full Crew (sold through WarriorPlus): 30 days.</li>
 <li>Any other paid product: the window on its page, 14 to 90 days.</li>
 </ul>
 <h2>If something is broken</h2>
 <p>If a product is broken, missing or not what I described, email me within its refund window and I will make it right or refund you.</p>
 <h2>How to ask</h2>
-<p>Email <a href="mailto:{MAIL}">{MAIL}</a> from the address you used to buy, with your order details. Refunds go back to your original payment method through the payment processor and usually show up within 5 to 10 business days, depending on your bank.</p>
+<p>Email <a href="mailto:robcreece@gmail.com">robcreece@gmail.com</a> from the address you used to buy, with your order details. Refunds go back to your original payment method through the payment processor and usually show up within 5 to 10 business days, depending on your bank.</p>
 <h2>Free tools</h2>
 <p>Free tools cost nothing, so there is nothing to refund.</p>"""),
  "earnings-disclaimer": ("Earnings Disclaimer", "No promise of income or results.", """
