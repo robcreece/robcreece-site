@@ -381,7 +381,12 @@
         "text": "Your first sale will feel too early. Good. \"Ready\" is where first sales go to die. Post the offer, send the messages, and fix the product after somebody buys it."
       }
     ],
-    "closer": "Before you close this page: one problem picked, small thing built, price set, checkout link working, 5 helpful answers posted, 10 conversations started. Stuck on a step? Reply to the email this came in and tell me the number. I read every reply."
+    "closer": "Before you close this page: one problem picked, small thing built, price set, checkout link working, 5 helpful answers posted, 10 conversations started. Stuck on a step? Reply to the email this came in and tell me the number. I read every reply.",
+    "cta": {
+      "intro": "Got step one picked? Good. Now find out whether anyone would pay to solve it. PDF Profits gives you four topic checks, the PDF-building prompts, and the organic posting steps to get it in front of people. It's $7. I'd rather you spend an afternoon testing one idea than another month watching people tell you to start a business.",
+      "label": "See PDF Profits ($7)",
+      "url": "/pdf-profits/?src=first-sale-resource"
+    }
   },
   "clip-factory": {
     "title": "The Zero-Dollar Clip Factory",
