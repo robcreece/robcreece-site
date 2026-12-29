@@ -5,7 +5,7 @@ from pathlib import Path
 e = html.escape
 
 TITLE = "PDF Profits"
-SUB = "Turn what people already search for into small paid PDFs. Your first one listed in 24 hours. Three of them in 30 days."
+SUB = "Turn what people already search for into small paid PDFs. Your first one listed by Day 3. Three of them in 30 days."
 
 P1 = """You are an expert teacher and editor. Turn my notes below into a short, premium PDF guide that solves ONE problem for a beginner.
 

@@ -162,7 +162,12 @@ def render(o, site):
 {''.join(f'<li>{e(x)}</li>' for x in o['not_for'])}
 </ul>
 
-<h2>The Pitch</h2>
+<h2>Three Days From Now</h2>
+<p>Picture the third night. The house is finally quiet.</p>
+<p>Your first PDF is live. It has a name that sells the result, not the file. You know people pay for that topic, because you checked before you built a thing.</p>
+<p>You posted about it once today. And when someone comments, you won't freeze. What to say is written out for you on page 8.</p>
+<p class="big">You're not the person with the screenshot folder anymore. <span class="hl">You're the person with something for sale.</span></p>
+<p>Now the honest part.</p>
 <p>It's {price}.</p>
 <p>It won't make you rich. It's a $7 guide about making $7 PDFs. March 19th was my day, not a promise about yours. What you sell depends on your topic, your effort and your market.</p>
 <p>Here's what I will say. Follow the plan, and by Day 3 you'll have a product listed for sale, or you'll know exactly which step you're stuck on.</p>
@@ -173,6 +178,7 @@ def render(o, site):
 <div class="price">{price}</div>
 <p>One-time payment. No subscription.</p>
 <p>The full guide, the six prompts, the Facebook and YouTube posting system and the 30-day plan, on your own page and as a PDF.</p>
+<p class="why"><strong>Why only $7?</strong> Because it's the same price you'll charge for yours. If a $7 PDF can't sell you, I've got no business telling you yours will sell.</p>
 {button("Get Instant Access for $7", "Secure checkout by Dodo Payments")}
 </div>
 
@@ -187,6 +193,7 @@ def render(o, site):
 
 <div class="ps">
 <p><strong>P.S.</strong> Remember the one place buyers tell you, in writing, exactly what to put in your PDF? It's free. It takes five minutes to check. Most sellers never look there. It's on page 2.</p>
+<p><strong>P.P.S.</strong> You can keep researching. A year from now the screenshot folder will be bigger, and you'll still be at zero sales. Or you can have your first PDF listed by Day 3. Your call.</p>
 </div>
 {button("Yes, I Want PDF Profits for $7", "30-day money-back guarantee")}
 </main>
@@ -203,8 +210,13 @@ def render(o, site):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(o['sub'])}"><meta property="og:type" content="website"><meta property="og:url" content="{site['domain']}/{SLUG_OUT}/"><meta property="og:image" content="{site['domain']}/assets/rob.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<style>{CSS}body{{background:#DCCFB6}}.letter{{box-shadow:0 0 40px rgba(60,40,20,.18)}}.proof{{margin:30px auto;max-width:460px}}.proof img{{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #d8cdb8;box-shadow:0 6px 22px rgba(60,40,20,.18)}}.proof figcaption{{text-align:center;font-style:italic;font-size:16px;color:#7a6e5e;margin-top:10px}}.pg{{color:#7a6e5e;font-style:italic;white-space:nowrap}}</style>
-</head><body>{body}</body></html>"""
+<style>{CSS}body{{background:#DCCFB6}}.letter{{box-shadow:0 0 40px rgba(60,40,20,.18)}}.proof{{margin:30px auto;max-width:460px}}.proof img{{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #d8cdb8;box-shadow:0 6px 22px rgba(60,40,20,.18)}}.proof figcaption{{text-align:center;font-style:italic;font-size:16px;color:#7a6e5e;margin-top:10px}}.pg{{color:#7a6e5e;font-style:italic;white-space:nowrap}}.offer p.why{{color:var(--text);font-size:18px;margin:14px auto 0;max-width:520px}}</style>
+</head><body>{body}<script>
+(function(){{var q=new URLSearchParams(location.search),s=q.get("src")||q.get("utm_source")||"";
+if(!s&&document.referrer){{try{{var h=new URL(document.referrer).hostname;if(h&&h!==location.hostname)s="ref-"+h}}catch(x){{}}}}
+s=s.toLowerCase().replace(/[^a-z0-9._-]/g,"").slice(0,60);if(!s)return;
+document.querySelectorAll("a.btn").forEach(function(a){{a.href+="&metadata_source="+encodeURIComponent(s)}})}})();
+</script></body></html>"""
 
 
 def build(dist, offers, site):
