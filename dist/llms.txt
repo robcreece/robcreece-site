@@ -13,7 +13,6 @@
 
 ## Products
 - [The One-Chat Launchpad](https://robcreece.com/launchpad/) ($19): Paste one master prompt into Claude and answer its questions. You finish with a site you control and a page that collects emails. A starter template and two cheat sheets keep you from getting stuck, and you stay in control of every click.
-- [The Overlay Agency](https://robcreece.com/overlay-agency/) ($4): Your clients film. Software adds the on-screen graphics. You find the clients and send back the file. This short guide shows who buys, what to say and what to charge.
 
 ## Blog and videos
 - [Blog](https://robcreece.com/blog/)

@@ -162,8 +162,8 @@
       "thanks_body": "It should land in a minute or two. If it doesn't, check Promotions or Spam and move it to your main inbox.",
       "delivery_label": "Open The Clip Factory",
       "delivery_url": "/r/clip-factory/",
-      "next_label": "Want to get paid for video work? See The Overlay Agency",
-      "next_url": "/overlay-agency/"
+      "next_label": "Next: get your first sale with the free First-Sale Cheat Sheet",
+      "next_url": "/first-sale/"
     },
     {
       "slug": "flip-kit",
@@ -448,7 +448,8 @@
       "guarantee": "30-day guarantee: if the guide isn't useful to you, reply to any email from Rob within 30 days and you get your $4 back. No hoops.",
       "welcome_title": "Your copy of The Overlay Agency",
       "upsell": null,
-      "foot": "This is a guide for informational purposes. Rob Reece co-owns Grafsy, the software it recommends. No sales or income are guaranteed."
+      "foot": "This is a guide for informational purposes. Rob Reece co-owns Grafsy, the software it recommends. No sales or income are guaranteed.",
+      "retired": true
     },
     {
       "slug": "pdf-profits",

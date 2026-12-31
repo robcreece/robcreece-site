@@ -65,7 +65,7 @@ PAGES = {
 <h2>Current guarantees</h2>
 <ul>
 <li>The Launchpad and anything bought with it: 30 days. Follow the steps in the Click Guide. If you do not end up with a live site, reply to any email from me within 30 days of buying and I will refund you in full. No hoops.</li>
-<li>The Overlay Agency: 30 days. If the guide is not useful to you, reply to any email from me within 30 days.</li>
+<li>The Overlay Agency (no longer sold, for past buyers): 30 days. If the guide is not useful to you, reply to any email from me within 30 days.</li>
 <li>First Shift, Boss Talk and Full Crew (sold through WarriorPlus): 30 days.</li>
 <li>Any other paid product: the window on its page, 14 to 90 days.</li>
 </ul>

@@ -74,7 +74,9 @@ def form_block(m):
 
 # ---------- hub ----------
 from urllib.parse import quote
-offers = cfg.get("offers", [])
+retired = [o for o in cfg.get("offers", []) if o.get("retired")]  # no longer sold: only the buyers' welcome page is kept
+cfg["offers"] = [o for o in cfg.get("offers", []) if not o.get("retired")]
+offers = cfg["offers"]
 import links as _lk
 _lp = _lk.load_posts()[:3]
 _lv = _lk.load_videos()[:3]
@@ -207,14 +209,14 @@ L = root / "launchpad" / "rendered"
 def rd(n): return (L / n).read_text()
 def prompt_box(txt, pid):
     return f'<pre class="promptbox" id="{pid}">{e(txt)}</pre><p><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById(\'{pid}\').innerText);this.textContent=\'Copied\'">Copy the prompt</button></p>'
-for o in offers:
+for o in offers + retired:
     def buy_url(arm=None):
         r = f"{site.get('checkout_return_base', site['domain'])}" + (o.get("return_path") or f"/welcome/{o['welcome_token']}/") + (f"?arm={arm}" if arm else "")
         u = f"https://checkout.dodopayments.com/buy/{o['product_id']}?quantity=1&redirect_url={quote(r, safe='')}"
         return u + (f"&metadata_arm={arm}&metadata_funnel={o['slug']}" if arm else "")
     buy = buy_url()
-    bd = root / "dist" / "buy" / o["slug"]; bd.mkdir(parents=True, exist_ok=True)
-    (bd / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Redirecting to checkout</title><meta http-equiv="refresh" content="0;url={e(buy)}"><p>Taking you to checkout... <a href="{e(buy)}">Continue</a></p><script>location.replace({json.dumps(buy)})</script>')
+    bd = root / "dist" / "buy" / o["slug"]
+    if not o.get("retired"): bd.mkdir(parents=True, exist_ok=True); (bd / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Redirecting to checkout</title><meta http-equiv="refresh" content="0;url={e(buy)}"><p>Taking you to checkout... <a href="{e(buy)}">Continue</a></p><script>location.replace({json.dumps(buy)})</script>')
     inc = "".join(f"<li>{e(x)}</li>" for x in o["includes"])
     needs = "".join(f"<li>{e(x)}</li>" for x in o["needs"])
     notf = "".join(f"<li>{e(x)}</li>" for x in o["not_for"])
@@ -243,9 +245,11 @@ for o in offers:
 {links.related(f"/{o['slug']}/", None, magnets, [x for x in offers if x['slug'] != o['slug'] and not x.get('funnel_only')])}
 <p class="foot">One-time payment of {e(o['price'])}. Checkout is handled by Dodo Payments. See the <a href="/refunds/">Refund Policy</a>, <a href="/terms/">Terms</a> and <a href="/earnings-disclaimer/">Earnings Disclaimer</a>. {e(o.get('foot', 'This is a set of instructions and files for an AI assistant. No sales or income are guaranteed.'))}</p>
 </div></section>"""
-    d = dist / o["slug"]; d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(layout(f"{o['title']} | Rob Reece", o["sub"], body, f"/{o['slug']}/", noindex=bool(o.get("funnel_only"))))
-    for arm in o.get("arms", []):  # A/B test copies: same page, checkout tagged with the arm
+    d = dist / o["slug"]
+    if not o.get("retired"):
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(layout(f"{o['title']} | Rob Reece", o["sub"], body, f"/{o['slug']}/", noindex=bool(o.get("funnel_only"))))
+    for arm in ([] if o.get("retired") else o.get("arms", [])):  # A/B test copies: same page, checkout tagged with the arm
         ad = d / arm; ad.mkdir(parents=True, exist_ok=True)
         (ad / "index.html").write_text(layout(f"{o['title']} | Rob Reece", o["sub"], body.replace(e(buy), e(buy_url(arm))), f"/{o['slug']}/", noindex=True))
     # welcome page (noindex, unguessable path)
@@ -321,3 +325,6 @@ ik = cfg["site"].get("indexnow_key")
 if ik:
     (dist / f"{ik}.txt").write_text(ik)
 print("built", len(list(dist.rglob('*.html'))), "pages")
+
+# old URLs of retired pages
+(dist / "_redirects").write_text("/overlay-agency/* / 301\n/overlay-agency / 301\n/buy/overlay-agency/* / 301\n/buy/overlay-agency / 301\n/videos/claude-vs-grafsy-video-graphics/* /videos/ 301\n/videos/claude-vs-grafsy-video-graphics /videos/ 301\n")

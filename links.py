@@ -13,8 +13,6 @@ AUTOLINK = [
     ("DM Reply Builder", "/dm-reply-builder/"),
     ("One-Prompt Website", "/one-prompt-website/"),
     ("One-Chat Launchpad", "/launchpad/"), ("Launchpad", "/launchpad/"),
-    ("Overlay Agency", "/overlay-agency/"),
-    ("Grafsy", "https://grafsy.app/?utm_source=robcreece&utm_medium=video&utm_campaign=claude-vs-grafsy"),
 ]
 
 
