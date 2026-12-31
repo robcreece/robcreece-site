@@ -204,6 +204,11 @@ for _k in (root / "assets/kits").glob("*.html"):
     _d = dist / "r" / _k.stem; _d.mkdir(parents=True, exist_ok=True)
     shutil.copy(_k, _d / "index.html")
 
+# designed standalone pages kept outside the menu and sitemap (assets/standalone/<path>/index.html -> /<path>/)
+for _s in (root / "assets/standalone").rglob("index.html"):
+    _d = dist / _s.parent.relative_to(root / "assets/standalone"); _d.mkdir(parents=True, exist_ok=True)
+    shutil.copy(_s, _d / "index.html")
+
 # ---------- paid offers: sales pages + welcome (delivery) pages ----------
 L = root / "launchpad" / "rendered"
 def rd(n): return (L / n).read_text()
