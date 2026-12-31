@@ -1,219 +1,219 @@
 {
- "freebie_series": {
-  "name": "One-Prompt Website: follow-up (6 emails)",
-  "emails": [
-   {
-    "day": 0,
-    "send": "~1 minute after opt-in",
-    "subject": "Your prompt is here (plus a free bonus)",
-    "body": "Thanks for grabbing the One-Prompt Website.\n\nHere it is: {SITE}/r/one-prompt-website/\n\nOpen a new chat with Claude. Paste the prompt. Answer its questions. About 10 minutes.\n\nOne quick favor. Hit reply and say hi. One word is fine. It tells your inbox I'm a real person, so the next ones land where you'll see them. I read every reply myself.\n\nSince you're here, take this too. It's free.\n\nThe Robot Tells. 12 giveaways that make your writing sound like a machine, and the fix for each: {SITE}/r/robot-tells/\n\nFix those and the page you just built reads like a person wrote it. Because a person did.\n\nNow the honest part.\n\nThe free prompt stops at a free web address. No domain of your own. No way to collect and email the people who sign up.\n\nThat's what the One-Chat Launchpad is for. One chat with Claude builds your site, your freebie and your email setup on your own domain. You get the master prompt, a starter template, a click guide and a rollback card.\n\n$19. One time.\n\n{SITE}/launchpad/\n\nUse the free prompt first if you want. The Launchpad will still be there.\n\nRob"
-   },
-   {
-    "day": 0,
-    "send": "+5 hours after email 1",
-    "subject": "quick question",
-    "body": "One question.\n\nWhat do you actually want help with right now?\n\nNot the polite answer. The real one. The thing you'd ask me if we were sitting at the same table.\n\nHit reply and tell me in a sentence or two.\n\nI read every reply myself. I'll write back with a straight answer. If it's easier to show than tell, I'll record you a short video instead.\n\nRob"
-   },
-   {
-    "day": 1,
-    "subject": "Did the prompt work?",
-    "body": "Quick check. Did you get to run it?\n\nThe two places people get stuck:\n\n1. They don't know what to give away. Fix: ask Claude for three options based on your audience's biggest frustration, then pick the one you could finish today.\n2. They get stuck at the free hosting step. Fix: tell Claude exactly which screen you're on and what it says. It will walk you through it.\n\nIf you're stuck somewhere else, reply and tell me where.\n\nRob"
-   },
-   {
-    "day": 3,
-    "subject": "What the free version leaves out",
-    "body": "The free prompt gets you a real page on a free web address. It deliberately stops there.\n\nThree things it leaves out:\n\n1. Your own domain (yourname.com instead of yourname.workers.dev)\n2. Collecting and emailing the people who sign up\n3. The part where it all connects\n\nI built my own site, two freebies and the email setup in one chat with Claude. The prompt I used, packaged with a starter template, is called the One-Chat Launchpad. I'll tell you what's in it over the next few emails.\n\nRob"
-   },
-   {
-    "day": 5,
-    "subject": "The part that scares beginners",
-    "body": "The scary part of owning a website is DNS. That's the setting that connects your domain to your site. Get it wrong and your site, or your email, can stop working.\n\nSo the Launchpad has a rule: Claude copies every existing record first, then stops and asks you before it changes anything. It also comes with a one-page Rollback Card that shows how to undo the switch in about two minutes.\n\nYou keep control the whole way.\n\nRob"
-   },
-   {
-    "day": 7,
-    "subject": "What's inside the Launchpad",
-    "body": "Here's exactly what you get:\n\n- The master prompt that runs the whole build in one chat\n- A starter template (the same one this site is built on)\n- A click guide listing the few steps only you can do\n- The Rollback Card\n\nIt's $19, one time: {SITE}/launchpad/\n\nYou'll pay a registrar separately for a domain (roughly $10 to $25 a year). Email is a separate add-on.\n\nWho it's for: beginners who want a real site and a lead magnet without hiring anyone.\nWho it's not for: anyone who wants a promise of sales. I don't make those, and nobody honest can.\n\nYou also need Claude. It works best with a paid plan that has file tools and the Chrome extension. If Claude can't do a step, it walks you through it by hand.\n\nRob"
-   },
-   {
-    "day": 9,
-    "subject": "Last note from me on this",
-    "body": "That's the last email about the Launchpad.\n\nIf a website and a lead magnet are on your list, the free prompt is yours to keep: {SITE}/r/one-prompt-website/\n\nIf you want the full setup, it's here: {SITE}/launchpad/\n\nEither way, I'm glad you grabbed the prompt.\n\nRob"
-   }
-  ]
- },
- "buyer_series": {
-  "name": "Launchpad buyers: onboarding and add-on (3 emails)",
-  "emails": [
-   {
-    "day": 0,
-    "subject": "Your Launchpad is ready: start here",
-    "body": "Hi {first_name},\n\nThanks for buying. Your files are on the page after checkout, and Dodo emailed you the links too.\n\nStart here:\n1. Open the Click Guide so you know which steps are yours.\n2. Open a new chat with Claude and paste the master prompt.\n3. Answer the intake questions. Claude takes it from there.\n\nIf you get stuck, reply with the screen you're on and what it says.\n\nRob"
-   },
-   {
-    "day": 2,
-    "subject": "How's the build going?",
-    "body": "Hi {first_name},\n\nChecking in. Where are you in the build?\n\nIf your site isn't live on a free address yet, start there. Don't touch the domain until the free address works.\n\nIf you're stuck, reply with the stage and what you see.\n\nRob"
-   },
-   {
-    "day": 4,
-    "subject": "When you're ready for email",
-    "body": "Hi {first_name},\n\nOnce your site is live on your own domain, the next piece is email: sending from your domain, a signup form, and a welcome series.\n\nThere's an Email Add-on for that. It has the Stage 6 prompt and 5 welcome-email templates. It's $19: {SITE}/email-addon/\n\nA warning so you don't waste time: email tools often need to approve your account before they send to outside addresses, and that can take a day or more. Start it early.\n\nNo rush. Get the site live first.\n\nRob"
-   }
-  ]
- },
- "first_sale_series": {
-  "name": "First-Sale Cheat Sheet: delivery + 3 follow-ups",
-  "trigger": "Added to audience: First-Sale Cheat Sheet Leads",
-  "emails": [
-   {
-    "day": 0,
-    "send": "~1 minute after opt-in",
-    "subject": "Your First-Sale Cheat Sheet",
-    "body": "Here it is: {SITE}/r/first-sale/\n\nThere's a PDF on the same page if you'd rather print it and tape it to your monitor.\n\nYour only job today is step 1. Pick one problem. Not your passion. A small, annoying problem somebody would pay $7 to make go away this week.\n\nStuck? Paste this into ChatGPT or Claude:\n\n\"List 20 small problems [your audience] complains about online. Which 3 would someone pay $7 to fix this week?\"\n\nOne favor. Hit reply and tell me the problem you picked. One line is fine. It tells your inbox I'm a real person, so the next emails land where you'll see them. And I'll tell you straight if it's a good first product.\n\nRob"
-   },
-   {
-    "day": 1,
-    "subject": "the smallest thing",
-    "body": "Most first products die because they're too big.\n\nSomebody picks a good problem. Then they spend six weeks building a course nobody asked for. Then they quit.\n\nStep 2 on your cheat sheet is the fix. One page. One afternoon.\n\nHere's the test: can you finish it before dinner? If not, cut it in half. Then cut it again.\n\nNot this: \"The Complete Instagram Growth System.\"\nThis: \"5 Story frames that get DMs for home bakers.\" One page.\n\nPaste this into any AI to get a first draft:\n\n\"Write a one-page fix for [problem]. Plain words. Steps only. Include one example.\"\n\nThen rewrite it in your own words. Price it at $7. Done.\n\nReply and tell me what you're building. I'll tell you what to cut.\n\nRob"
-   },
-   {
-    "day": 3,
-    "subject": "the message that gets the first sale",
-    "body": "Steps 5 and 6 are where first sales actually happen. Conversations.\n\nMost people skip them. They post their product once, hear crickets, and decide it doesn't work.\n\nHere's the difference.\n\nThe message that gets ignored:\n\"Hey! I made a product you'll love. Want to buy it?\"\n\nThe message that gets answered:\n\"Saw your comment about [problem]. Is that still bugging you?\"\n\nWhen they say yes:\n\"I made a one-page fix for exactly that. It's $7. Want the link?\"\n\nThat's it. No pitch until they've told you the problem is real.\n\nWhere do you find them? Facebook groups, comment sections, anywhere your person is already complaining. Answer five real questions there first, for free. Then start your ten conversations.\n\nTen messages won't guarantee a sale. But almost nobody sends ten, and that's why almost nobody gets one.\n\nRob"
-   },
-   {
-    "day": 5,
-    "subject": "still stuck on step 1?",
-    "body": "If you've read the cheat sheet and you're still stuck on step 1, you're not alone. Picking the problem is the hardest part.\n\nSo here's a shortcut: a problem that's already proven.\n\nYouTubers and video creators hate making on-screen graphics. Lower thirds, title cards, captions. Most of them would happily pay somebody else to do it.\n\nWith AI software, you can make those graphics without being an editor and sell it as a one-person service.\n\nI wrote a short guide on exactly how: who buys, what to message them, and what to charge. It's called The Overlay Agency, and it's $4.\n\n{SITE}/overlay-agency/\n\nFull disclosure: I co-own Grafsy, the software the guide recommends, so I earn if you buy it. That's why the guide only costs $4. Weigh it with that in mind.\n\nAnd if you already picked your problem, ignore this and go send your ten messages.\n\nRob"
-   }
-  ]
- },
- "robot_tells_series": {
-  "name": "The Robot Tells: delivery + 2 follow-ups",
-  "trigger": "Added to audience: Robot Tells Leads",
-  "emails": [
-   {
-    "day": 0,
-    "send": "~1 minute after opt-in",
-    "subject": "The Robot Tells (your checklist)",
-    "body": "Here it is: {SITE}/r/robot-tells/\n\n12 giveaways that tell people a robot wrote your post, with a fix for each one.\n\nDon't read all 12 today. Do this instead:\n\nTake the last thing you posted. Check it against tells 1, 4 and 5. The throat-clearing opener, the fancy words, the dashes. Those three show up in almost every AI draft.\n\nFix just those and post the new version. That's it.\n\nOne favor. Hit reply and tell me which tell you caught in your own writing. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
-   },
-   {
-    "day": 1,
-    "subject": "delete your first sentence",
-    "body": "Quickest fix on the whole checklist:\n\nDelete the first sentence of your post.\n\nAI almost always opens by clearing its throat. \"In today's world...\" \"Let's talk about...\" \"Have you ever wondered...\"\n\nThe real post usually starts at sentence two.\n\nNot this: \"In today's fast-paced world, building an audience matters more than ever.\"\nThis: \"Nobody followed me for the first 90 days.\"\n\nTry it on your next draft before you post. If sentence two can stand on its own, you just made the post better in four seconds.\n\nRob"
-   },
-   {
-    "day": 3,
-    "subject": "posts that sound human, and then what?",
-    "body": "Fixing the robot tells gets people to stop scrolling. It doesn't make you money by itself.\n\nFor that you need something to sell, even something tiny.\n\nIf you don't have that yet, I made a free one-page cheat sheet for it. Seven steps from \"I have nothing to sell\" to your first buyer, with an AI prompt for each step.\n\n{SITE}/first-sale/\n\nNo cost. Same as this checklist.\n\nAnd if you already have an offer, ignore this and go post something that sounds like you.\n\nRob"
-   }
-  ]
- },
- "ai_word_list_series": {
-  "name": "The AI Word List: delivery + 2 follow-ups",
-  "trigger": "Added to audience: AI Word List Leads",
-  "emails": [
-   {
-    "day": 0,
-    "send": "~1 minute after opt-in",
-    "subject": "Your AI Word List",
-    "body": "Here it is: {SITE}/r/ai-word-list/\n\nThe words that get people to reply, call or buy, grouped by the job they do, with a weak and a stronger example for each.\n\nStart with group 1, the words that get a reply. Use one in the first line of your next DM or comment.\n\nNot this: \"Hi, I help people grow their business. Interested?\"\nThis: \"Quick question. Saw your post about your first launch. What's been the hardest part so far?\"\n\nOne rule with all of it: only use a word if it's true. Fake urgency costs you more than it earns.\n\nOne favor. Hit reply and tell me which word you're trying first. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
-   },
-   {
-    "day": 1,
-    "subject": "the most underrated word",
-    "body": "If you only use one word from the list, use \"because.\"\n\nA claim on its own sounds like a pitch. A claim with a reason sounds like a fact.\n\nNot this: \"This method really works.\"\nThis: \"This works because you message people who already said they have the problem.\"\n\nPut \"because\" right after your biggest claim in your next post. Then give one real reason. A number, a test you ran, something you saw.\n\nThat's group 6 on your list if you want more like it.\n\nRob"
-   },
-   {
-    "day": 3,
-    "subject": "good words, nothing to sell?",
-    "body": "The word list makes people reply. But a reply only turns into money if you have something to offer them.\n\nIf you don't have that yet, I made a free one-page cheat sheet for it. Seven steps from \"I have nothing to sell\" to your first buyer, with an AI prompt for each step.\n\n{SITE}/first-sale/\n\nNo cost. Same as the word list.\n\nAnd if you already have an offer, ignore this and go use \"quick question\" on ten people today.\n\nRob"
-   }
-  ]
- },
- "clip_factory_series": {
-  "name": "The Zero-Dollar Clip Factory: delivery + 4 follow-ups",
-  "trigger": "Added to audience: Clip Factory Leads",
-  "emails": [
-   {
-    "day": 0,
-    "send": "~1 minute after opt-in",
-    "subject": "The Clip Factory (your kit)",
-    "body": "Here it is: {SITE}/r/clip-factory/\n\nThe tools, the script and all 8 prompts.\n\nDon't try to do the whole thing tonight. Do step 1. Install the three free tools until your screen prints the word \"ready\". That's the only part that can feel like homework. Everything after it is copy, paste, Enter.\n\nIf it fights you, there's a prompt for that right under the install steps. Paste it into ChatGPT and it walks you through it one click at a time.\n\nOne favor. Hit reply and tell me what you'll clip first. A podcast, a YouTube video, a Facebook live, a webinar, a sermon. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
-   },
-   {
-    "day": 1,
-    "send": "day 1",
-    "subject": "the line before the hook",
-    "body": "Most clips die in the first 3 seconds.\n\nNot because the moment is bad. Because the clip starts one line too early.\n\nNot this:\n\"So yeah, that's kind of what happened. Anyway, my first sale was seven bucks...\"\n\nThis:\n\"My first sale was seven bucks. And it changed everything.\"\n\nSame moment. Six seconds shorter. One of those gets scrolled past.\n\nThat's what Prompt 3 on the kit page does. It goes through your clip list and moves every start time to the line where the hook actually begins.\n\n{SITE}/r/clip-factory/\n\nRun it before you cut. Takes two minutes.\n\nRob"
-   },
-   {
-    "day": 3,
-    "send": "day 3",
-    "subject": "you already filmed it",
-    "body": "Quick math.\n\nA one-hour video has maybe 10 moments worth posting on their own. Podcast, live, webinar, sermon. Same math.\n\nMost people post the full thing, share the link once, and wonder why nobody watched.\n\nThe full video isn't the content. It's the raw material. The 10 clips are what people actually see.\n\nYou already did the hard part. You sat down and talked for an hour. The Clip Factory turns that into two weeks of posts without opening an editor.\n\nIf you've cut your first batch, hit reply and tell me how many clips you got. If you got stuck, reply and tell me which step. I read these myself.\n\n{SITE}/r/clip-factory/\n\nRob"
-   },
-   {
-    "day": 5,
-    "send": "day 5",
-    "subject": "people pay for this",
-    "body": "Here's something most people miss.\n\nOnce you can make clean clips from a long video, you can do it for someone else.\n\nPodcasters, coaches, churches and local businesses film plenty. They hate editing. A lot of them would rather pay somebody than learn it.\n\nI wrote a $4 guide on selling one simple video service like that. It's called The Overlay Agency. Who buys, the exact messages to send, and what to charge so you don't work for less than it costs you.\n\nFull disclosure: I co-own the software the guide uses. That's why it's $4. Weigh it with that in mind.\n\n{SITE}/overlay-agency/\n\nRob"
-   },
-   {
-    "day": 7,
-    "send": "day 7",
-    "subject": "last one on clips",
-    "body": "Last email about clipping, then I'll leave you alone on it.\n\nThree things decide if a clip works:\n\n1. The first line. Hook first. No warm-up.\n2. It stands alone. A stranger gets it with zero context.\n3. It ends on the payoff. Not mid-thought.\n\nEverything else, captions, crop, music, matters less than those three.\n\nThe kit has prompts for all of it: {SITE}/r/clip-factory/\n\nAnd if you want to turn this into money, The Overlay Agency is still $4: {SITE}/overlay-agency/\n\nWhat are you working on right now? Hit reply. One line.\n\nRob"
-   }
-  ]
- },
- "flip_kit_series": {
-  "name": "The Freebie-to-$7 Flip Kit: delivery + 4 follow-ups",
-  "trigger": "Added to audience: Flip Kit Leads",
-  "emails": [
-   {
-    "day": 0,
-    "send": "~1 minute after opt-in",
-    "subject": "The Flip Kit (your copy)",
-    "body": "Here it is: {SITE}/r/flip-kit/\n\nNine cards. There's a PDF on that page too, if you'd rather print it and fill it in with a pen.\n\nDon't try to read the whole thing tonight. Do Card 2, the 2-minute audit. Tick the boxes honestly. If you tick 2 or more, you don't have an email problem. You have a who-is-on-the-list problem, and the rest of the kit fixes that.\n\nOne favor. Hit reply and tell me the name of the freebie you're flipping first. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam. And I'll tell you if it passes the \"never flip\" test.\n\nRob"
-   },
-   {
-    "day": 1,
-    "send": "day 1",
-    "subject": "don't sell this one",
-    "body": "Before you flip anything, check it against Card 3.\n\nThree freebies you should never try to sell:\n\n1. The resource list. Links to other people's free stuff. Nobody pays for a bookmark folder.\n2. The motivation PDF. Mindset shifts and quotes. Feelings don't sell for $7. Results do.\n3. The 90-day payoff. If it takes longer than a weekend to use, a $7 buyer feels ripped off by Thursday.\n\nIf yours is one of those, don't polish it. Start fresh with the Flip Formula on Card 4.\n\n{SITE}/r/flip-kit/\n\nRob"
-   },
-   {
-    "day": 3,
-    "send": "day 3",
-    "subject": "topics are free",
-    "body": "\"Email marketing tips\" is a topic. Topics are free.\n\n\"5 copy-and-paste emails for your first week\" is an outcome. You can see the finish line in the name. Outcomes get paid for.\n\nThat's step 2 on Card 4. The formula:\n\n[Number] + [thing they get] + for [who] + who [pain]\n\nExample: \"30 Fill-in-the-Blank Posts for Affiliates Who Hate Writing.\"\n\nRename yours today. It takes ten minutes, and it changes how the whole thing sells.\n\nWant a second pair of eyes? Reply with your new name. I read these myself.\n\n{SITE}/r/flip-kit/\n\nRob"
-   },
-   {
-    "day": 5,
-    "send": "day 5",
-    "subject": "one down. two to go.",
-    "body": "Once your first $7 product is live, the question changes. It stops being \"will anyone buy?\" and starts being \"what do I make next?\"\n\nOne PDF is a test. Three is a shelf. And a shelf lets you bundle them at $27 and offer the bundle to everyone who already bought one.\n\nThat's what PDF Profits is for. It's my $7 guide to making new PDFs from scratch: how to pick a topic people already buy, how to build it with AI in your own words, and a 30-day plan for three of them.\n\nIt doesn't promise sales. Nothing honest does. It gives you the next two products.\n\n{SITE}/pdf-profits/\n\nRob"
-   },
-   {
-    "day": 7,
-    "send": "day 7",
-    "subject": "count purchases, not comments",
-    "body": "Last email about the flip, then I'll leave you alone on it.\n\nThree mistakes I see all the time:\n\n1. Pricing it at zero \"just for launch.\" That's a freebie with extra steps. Charge from day one.\n2. Making it big. If it took you more than a weekend, it's too big for $7.\n3. Mixing your lists. Keep buyers separate, so you always know who paid.\n\nThen post it where you posted the freebie. \"It's $7, link in comments, saves you a week.\" Fewer people will take you up on it. That's the point. Count purchases, not comments.\n\nThe kit: {SITE}/r/flip-kit/\nPDF Profits, still $7: {SITE}/pdf-profits/\n\nWhat are you flipping? Hit reply. One line.\n\nRob"
-   }
-  ]
- },
- "first_sale_blueprint_series": {
-  "name": "The First Sale Blueprint - delivery",
-  "trigger": "Added to audience: First Sale Blueprint Leads",
-  "emails": [
-   {
-    "day": 0,
-    "send": "right after opt-in",
-    "subject": "The First Sale Blueprint (your copy)",
-    "body": "Here it is: {SITE}/r/first-sale-blueprint/\n\nFive short chapters. About 10 minutes.\n\nDon't just read it. Do the exercise in Chapter 2. Write down three problems you've lived through and pick the one that hurts most. The offer builder in Chapter 3 takes it from there.\n\nOne favor. Hit reply and tell me the pain you picked. One line is fine. It tells your inbox I'm a real person, so my emails land where you'll see them. And I'll tell you straight if it's a good first product.\n\nRob"
-   }
-  ]
- }
+  "freebie_series": {
+    "name": "One-Prompt Website: follow-up (6 emails)",
+    "emails": [
+      {
+        "day": 0,
+        "send": "~1 minute after opt-in",
+        "subject": "Your prompt is here (plus a free bonus)",
+        "body": "Thanks for grabbing the One-Prompt Website.\n\nHere it is: {SITE}/r/one-prompt-website/\n\nOpen a new chat with Claude. Paste the prompt. Answer its questions. About 10 minutes.\n\nOne quick favor. Hit reply and say hi. One word is fine. It tells your inbox I'm a real person, so the next ones land where you'll see them. I read every reply myself.\n\nSince you're here, take this too. It's free.\n\nThe Robot Tells. 12 giveaways that make your writing sound like a machine, and the fix for each: {SITE}/r/robot-tells/\n\nFix those and the page you just built reads like a person wrote it. Because a person did.\n\nNow the honest part.\n\nThe free prompt stops at a free web address. No domain of your own. No way to collect and email the people who sign up.\n\nThat's what the One-Chat Launchpad is for. One chat with Claude builds your site, your freebie and your email setup on your own domain. You get the master prompt, a starter template, a click guide and a rollback card.\n\n$19. One time.\n\n{SITE}/launchpad/\n\nUse the free prompt first if you want. The Launchpad will still be there.\n\nRob"
+      },
+      {
+        "day": 0,
+        "send": "+5 hours after email 1",
+        "subject": "quick question",
+        "body": "One question.\n\nWhat do you actually want help with right now?\n\nNot the polite answer. The real one. The thing you'd ask me if we were sitting at the same table.\n\nHit reply and tell me in a sentence or two.\n\nI read every reply myself. I'll write back with a straight answer. If it's easier to show than tell, I'll record you a short video instead.\n\nRob"
+      },
+      {
+        "day": 1,
+        "subject": "Did the prompt work?",
+        "body": "Quick check. Did you get to run it?\n\nThe two places people get stuck:\n\n1. They don't know what to give away. Fix: ask Claude for three options based on your audience's biggest frustration, then pick the one you could finish today.\n2. They get stuck at the free hosting step. Fix: tell Claude exactly which screen you're on and what it says. It will walk you through it.\n\nIf you're stuck somewhere else, reply and tell me where.\n\nRob"
+      },
+      {
+        "day": 3,
+        "subject": "What the free version leaves out",
+        "body": "The free prompt gets you a real page on a free web address. It deliberately stops there.\n\nThree things it leaves out:\n\n1. Your own domain (yourname.com instead of yourname.workers.dev)\n2. Collecting and emailing the people who sign up\n3. The part where it all connects\n\nI built my own site, two freebies and the email setup in one chat with Claude. The prompt I used, packaged with a starter template, is called the One-Chat Launchpad. I'll tell you what's in it over the next few emails.\n\nRob"
+      },
+      {
+        "day": 5,
+        "subject": "The part that scares beginners",
+        "body": "The scary part of owning a website is DNS. That's the setting that connects your domain to your site. Get it wrong and your site, or your email, can stop working.\n\nSo the Launchpad has a rule: Claude copies every existing record first, then stops and asks you before it changes anything. It also comes with a one-page Rollback Card that shows how to undo the switch in about two minutes.\n\nYou keep control the whole way.\n\nRob"
+      },
+      {
+        "day": 7,
+        "subject": "What's inside the Launchpad",
+        "body": "Here's exactly what you get:\n\n- The master prompt that runs the whole build in one chat\n- A starter template (the same one this site is built on)\n- A click guide listing the few steps only you can do\n- The Rollback Card\n\nIt's $19, one time: {SITE}/launchpad/\n\nYou'll pay a registrar separately for a domain (roughly $10 to $25 a year). Email is a separate add-on.\n\nWho it's for: beginners who want a real site and a lead magnet without hiring anyone.\nWho it's not for: anyone who wants a promise of sales. I don't make those, and nobody honest can.\n\nYou also need Claude. It works best with a paid plan that has file tools and the Chrome extension. If Claude can't do a step, it walks you through it by hand.\n\nRob"
+      },
+      {
+        "day": 9,
+        "subject": "Last note from me on this",
+        "body": "That's the last email about the Launchpad.\n\nIf a website and a lead magnet are on your list, the free prompt is yours to keep: {SITE}/r/one-prompt-website/\n\nIf you want the full setup, it's here: {SITE}/launchpad/\n\nEither way, I'm glad you grabbed the prompt.\n\nRob"
+      }
+    ]
+  },
+  "buyer_series": {
+    "name": "Launchpad buyers: onboarding and add-on (3 emails)",
+    "emails": [
+      {
+        "day": 0,
+        "subject": "Your Launchpad is ready: start here",
+        "body": "Hi {first_name},\n\nThanks for buying. Your files are on the page after checkout, and Dodo emailed you the links too.\n\nStart here:\n1. Open the Click Guide so you know which steps are yours.\n2. Open a new chat with Claude and paste the master prompt.\n3. Answer the intake questions. Claude takes it from there.\n\nIf you get stuck, reply with the screen you're on and what it says.\n\nRob"
+      },
+      {
+        "day": 2,
+        "subject": "How's the build going?",
+        "body": "Hi {first_name},\n\nChecking in. Where are you in the build?\n\nIf your site isn't live on a free address yet, start there. Don't touch the domain until the free address works.\n\nIf you're stuck, reply with the stage and what you see.\n\nRob"
+      },
+      {
+        "day": 4,
+        "subject": "When you're ready for email",
+        "body": "Hi {first_name},\n\nOnce your site is live on your own domain, the next piece is email: sending from your domain, a signup form, and a welcome series.\n\nThere's an Email Add-on for that. It has the Stage 6 prompt and 5 welcome-email templates. It's $19: {SITE}/email-addon/\n\nA warning so you don't waste time: email tools often need to approve your account before they send to outside addresses, and that can take a day or more. Start it early.\n\nNo rush. Get the site live first.\n\nRob"
+      }
+    ]
+  },
+  "first_sale_series": {
+    "name": "First-Sale Cheat Sheet: delivery + 3 follow-ups",
+    "trigger": "Added to audience: First-Sale Cheat Sheet Leads",
+    "emails": [
+      {
+        "day": 0,
+        "send": "~1 minute after opt-in",
+        "subject": "Your First-Sale Cheat Sheet",
+        "body": "Here it is: {SITE}/r/first-sale/\n\nThere's a PDF on the same page if you'd rather print it and tape it to your monitor.\n\nYour only job today is step 1. Pick one problem. Not your passion. A small, annoying problem somebody would pay $7 to make go away this week.\n\nStuck? Paste this into ChatGPT or Claude:\n\n\"List 20 small problems [your audience] complains about online. Which 3 would someone pay $7 to fix this week?\"\n\nOne favor. Hit reply and tell me the problem you picked. One line is fine. It tells your inbox I'm a real person, so the next emails land where you'll see them. And I'll tell you straight if it's a good first product.\n\nRob"
+      },
+      {
+        "day": 1,
+        "subject": "the smallest thing",
+        "body": "Most first products die because they're too big.\n\nSomebody picks a good problem. Then they spend six weeks building a course nobody asked for. Then they quit.\n\nStep 2 on your cheat sheet is the fix. One page. One afternoon.\n\nHere's the test: can you finish it before dinner? If not, cut it in half. Then cut it again.\n\nNot this: \"The Complete Instagram Growth System.\"\nThis: \"5 Story frames that get DMs for home bakers.\" One page.\n\nPaste this into any AI to get a first draft:\n\n\"Write a one-page fix for [problem]. Plain words. Steps only. Include one example.\"\n\nThen rewrite it in your own words. Price it at $7. Done.\n\nReply and tell me what you're building. I'll tell you what to cut.\n\nRob"
+      },
+      {
+        "day": 3,
+        "subject": "the message that gets the first sale",
+        "body": "Steps 5 and 6 are where first sales actually happen. Conversations.\n\nMost people skip them. They post their product once, hear crickets, and decide it doesn't work.\n\nHere's the difference.\n\nThe message that gets ignored:\n\"Hey! I made a product you'll love. Want to buy it?\"\n\nThe message that gets answered:\n\"Saw your comment about [problem]. Is that still bugging you?\"\n\nWhen they say yes:\n\"I made a one-page fix for exactly that. It's $7. Want the link?\"\n\nThat's it. No pitch until they've told you the problem is real.\n\nWhere do you find them? Facebook groups, comment sections, anywhere your person is already complaining. Answer five real questions there first, for free. Then start your ten conversations.\n\nTen messages won't guarantee a sale. But almost nobody sends ten, and that's why almost nobody gets one.\n\nRob"
+      },
+      {
+        "day": 5,
+        "subject": "the hardest part",
+        "body": "If you've read the cheat sheet and you're still stuck on step 1, you're not alone. Picking what to sell is the hardest part.\n\nSo skip the guessing. Sell what people are already searching for.\n\nThat's all PDF Profits is: how to find a question people type in every day, answer it in a short PDF, and sell it for $7. It costs $7 too.\n\n{SITE}/pdf-profits/\n\nAnd if you already picked your problem, ignore this and go send your ten messages.\n\nRob"
+      }
+    ]
+  },
+  "robot_tells_series": {
+    "name": "The Robot Tells: delivery + 2 follow-ups",
+    "trigger": "Added to audience: Robot Tells Leads",
+    "emails": [
+      {
+        "day": 0,
+        "send": "~1 minute after opt-in",
+        "subject": "The Robot Tells (your checklist)",
+        "body": "Here it is: {SITE}/r/robot-tells/\n\n12 giveaways that tell people a robot wrote your post, with a fix for each one.\n\nDon't read all 12 today. Do this instead:\n\nTake the last thing you posted. Check it against tells 1, 4 and 5. The throat-clearing opener, the fancy words, the dashes. Those three show up in almost every AI draft.\n\nFix just those and post the new version. That's it.\n\nOne favor. Hit reply and tell me which tell you caught in your own writing. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
+      },
+      {
+        "day": 1,
+        "subject": "delete your first sentence",
+        "body": "Quickest fix on the whole checklist:\n\nDelete the first sentence of your post.\n\nAI almost always opens by clearing its throat. \"In today's world...\" \"Let's talk about...\" \"Have you ever wondered...\"\n\nThe real post usually starts at sentence two.\n\nNot this: \"In today's fast-paced world, building an audience matters more than ever.\"\nThis: \"Nobody followed me for the first 90 days.\"\n\nTry it on your next draft before you post. If sentence two can stand on its own, you just made the post better in four seconds.\n\nRob"
+      },
+      {
+        "day": 3,
+        "subject": "posts that sound human, and then what?",
+        "body": "Fixing the robot tells gets people to stop scrolling. It doesn't make you money by itself.\n\nFor that you need something to sell, even something tiny.\n\nIf you don't have that yet, I made a free one-page cheat sheet for it. Seven steps from \"I have nothing to sell\" to your first buyer, with an AI prompt for each step.\n\n{SITE}/first-sale/\n\nNo cost. Same as this checklist.\n\nAnd if you already have an offer, ignore this and go post something that sounds like you.\n\nRob"
+      }
+    ]
+  },
+  "ai_word_list_series": {
+    "name": "The AI Word List: delivery + 2 follow-ups",
+    "trigger": "Added to audience: AI Word List Leads",
+    "emails": [
+      {
+        "day": 0,
+        "send": "~1 minute after opt-in",
+        "subject": "Your AI Word List",
+        "body": "Here it is: {SITE}/r/ai-word-list/\n\nThe words that get people to reply, call or buy, grouped by the job they do, with a weak and a stronger example for each.\n\nStart with group 1, the words that get a reply. Use one in the first line of your next DM or comment.\n\nNot this: \"Hi, I help people grow their business. Interested?\"\nThis: \"Quick question. Saw your post about your first launch. What's been the hardest part so far?\"\n\nOne rule with all of it: only use a word if it's true. Fake urgency costs you more than it earns.\n\nOne favor. Hit reply and tell me which word you're trying first. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
+      },
+      {
+        "day": 1,
+        "subject": "the most underrated word",
+        "body": "If you only use one word from the list, use \"because.\"\n\nA claim on its own sounds like a pitch. A claim with a reason sounds like a fact.\n\nNot this: \"This method really works.\"\nThis: \"This works because you message people who already said they have the problem.\"\n\nPut \"because\" right after your biggest claim in your next post. Then give one real reason. A number, a test you ran, something you saw.\n\nThat's group 6 on your list if you want more like it.\n\nRob"
+      },
+      {
+        "day": 3,
+        "subject": "good words, nothing to sell?",
+        "body": "The word list makes people reply. But a reply only turns into money if you have something to offer them.\n\nIf you don't have that yet, I made a free one-page cheat sheet for it. Seven steps from \"I have nothing to sell\" to your first buyer, with an AI prompt for each step.\n\n{SITE}/first-sale/\n\nNo cost. Same as the word list.\n\nAnd if you already have an offer, ignore this and go use \"quick question\" on ten people today.\n\nRob"
+      }
+    ]
+  },
+  "clip_factory_series": {
+    "name": "The Zero-Dollar Clip Factory: delivery + 4 follow-ups",
+    "trigger": "Added to audience: Clip Factory Leads",
+    "emails": [
+      {
+        "day": 0,
+        "send": "~1 minute after opt-in",
+        "subject": "The Clip Factory (your kit)",
+        "body": "Here it is: {SITE}/r/clip-factory/\n\nThe tools, the script and all 8 prompts.\n\nDon't try to do the whole thing tonight. Do step 1. Install the three free tools until your screen prints the word \"ready\". That's the only part that can feel like homework. Everything after it is copy, paste, Enter.\n\nIf it fights you, there's a prompt for that right under the install steps. Paste it into ChatGPT and it walks you through it one click at a time.\n\nOne favor. Hit reply and tell me what you'll clip first. A podcast, a YouTube video, a Facebook live, a webinar, a sermon. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam.\n\nRob"
+      },
+      {
+        "day": 1,
+        "send": "day 1",
+        "subject": "the line before the hook",
+        "body": "Most clips die in the first 3 seconds.\n\nNot because the moment is bad. Because the clip starts one line too early.\n\nNot this:\n\"So yeah, that's kind of what happened. Anyway, my first sale was seven bucks...\"\n\nThis:\n\"My first sale was seven bucks. And it changed everything.\"\n\nSame moment. Six seconds shorter. One of those gets scrolled past.\n\nThat's what Prompt 3 on the kit page does. It goes through your clip list and moves every start time to the line where the hook actually begins.\n\n{SITE}/r/clip-factory/\n\nRun it before you cut. Takes two minutes.\n\nRob"
+      },
+      {
+        "day": 3,
+        "send": "day 3",
+        "subject": "you already filmed it",
+        "body": "Quick math.\n\nA one-hour video has maybe 10 moments worth posting on their own. Podcast, live, webinar, sermon. Same math.\n\nMost people post the full thing, share the link once, and wonder why nobody watched.\n\nThe full video isn't the content. It's the raw material. The 10 clips are what people actually see.\n\nYou already did the hard part. You sat down and talked for an hour. The Clip Factory turns that into two weeks of posts without opening an editor.\n\nIf you've cut your first batch, hit reply and tell me how many clips you got. If you got stuck, reply and tell me which step. I read these myself.\n\n{SITE}/r/clip-factory/\n\nRob"
+      },
+      {
+        "day": 5,
+        "send": "day 5",
+        "subject": "clips don't pay the bills",
+        "body": "Here's something most people miss.\n\nClips get you seen. They don't get you paid. You need something to sell when people show up.\n\nThe easiest first thing to sell is a $7 PDF that answers a question people already search for. PDF Profits shows you how to find that question and build the PDF in an afternoon.\n\n{SITE}/pdf-profits/\n\nRob"
+      },
+      {
+        "day": 7,
+        "send": "day 7",
+        "subject": "last one on clips",
+        "body": "Last email about clipping, then I'll leave you alone on it.\n\nThree things decide if a clip works:\n\n1. The first line. Hook first. No warm-up.\n2. It stands alone. A stranger gets it with zero context.\n3. It ends on the payoff. Not mid-thought.\n\nEverything else, captions, crop, music, matters less than those three.\n\nThe kit has prompts for all of it: {SITE}/r/clip-factory/\n\nAnd when you're ready to sell something off those clips, start here: {SITE}/pdf-profits/\n\nWhat are you working on right now? Hit reply. One line.\n\nRob"
+      }
+    ]
+  },
+  "flip_kit_series": {
+    "name": "The Freebie-to-$7 Flip Kit: delivery + 4 follow-ups",
+    "trigger": "Added to audience: Flip Kit Leads",
+    "emails": [
+      {
+        "day": 0,
+        "send": "~1 minute after opt-in",
+        "subject": "The Flip Kit (your copy)",
+        "body": "Here it is: {SITE}/r/flip-kit/\n\nNine cards. There's a PDF on that page too, if you'd rather print it and fill it in with a pen.\n\nDon't try to read the whole thing tonight. Do Card 2, the 2-minute audit. Tick the boxes honestly. If you tick 2 or more, you don't have an email problem. You have a who-is-on-the-list problem, and the rest of the kit fixes that.\n\nOne favor. Hit reply and tell me the name of the freebie you're flipping first. One line is fine. It tells your inbox I'm a real person, so the next emails don't land in spam. And I'll tell you if it passes the \"never flip\" test.\n\nRob"
+      },
+      {
+        "day": 1,
+        "send": "day 1",
+        "subject": "don't sell this one",
+        "body": "Before you flip anything, check it against Card 3.\n\nThree freebies you should never try to sell:\n\n1. The resource list. Links to other people's free stuff. Nobody pays for a bookmark folder.\n2. The motivation PDF. Mindset shifts and quotes. Feelings don't sell for $7. Results do.\n3. The 90-day payoff. If it takes longer than a weekend to use, a $7 buyer feels ripped off by Thursday.\n\nIf yours is one of those, don't polish it. Start fresh with the Flip Formula on Card 4.\n\n{SITE}/r/flip-kit/\n\nRob"
+      },
+      {
+        "day": 3,
+        "send": "day 3",
+        "subject": "topics are free",
+        "body": "\"Email marketing tips\" is a topic. Topics are free.\n\n\"5 copy-and-paste emails for your first week\" is an outcome. You can see the finish line in the name. Outcomes get paid for.\n\nThat's step 2 on Card 4. The formula:\n\n[Number] + [thing they get] + for [who] + who [pain]\n\nExample: \"30 Fill-in-the-Blank Posts for Affiliates Who Hate Writing.\"\n\nRename yours today. It takes ten minutes, and it changes how the whole thing sells.\n\nWant a second pair of eyes? Reply with your new name. I read these myself.\n\n{SITE}/r/flip-kit/\n\nRob"
+      },
+      {
+        "day": 5,
+        "send": "day 5",
+        "subject": "one down. two to go.",
+        "body": "Once your first $7 product is live, the question changes. It stops being \"will anyone buy?\" and starts being \"what do I make next?\"\n\nOne PDF is a test. Three is a shelf. And a shelf lets you bundle them at $27 and offer the bundle to everyone who already bought one.\n\nThat's what PDF Profits is for. It's my $7 guide to making new PDFs from scratch: how to pick a topic people already buy, how to build it with AI in your own words, and a 30-day plan for three of them.\n\nIt doesn't promise sales. Nothing honest does. It gives you the next two products.\n\n{SITE}/pdf-profits/\n\nRob"
+      },
+      {
+        "day": 7,
+        "send": "day 7",
+        "subject": "count purchases, not comments",
+        "body": "Last email about the flip, then I'll leave you alone on it.\n\nThree mistakes I see all the time:\n\n1. Pricing it at zero \"just for launch.\" That's a freebie with extra steps. Charge from day one.\n2. Making it big. If it took you more than a weekend, it's too big for $7.\n3. Mixing your lists. Keep buyers separate, so you always know who paid.\n\nThen post it where you posted the freebie. \"It's $7, link in comments, saves you a week.\" Fewer people will take you up on it. That's the point. Count purchases, not comments.\n\nThe kit: {SITE}/r/flip-kit/\nPDF Profits, still $7: {SITE}/pdf-profits/\n\nWhat are you flipping? Hit reply. One line.\n\nRob"
+      }
+    ]
+  },
+  "first_sale_blueprint_series": {
+    "name": "The First Sale Blueprint - delivery",
+    "trigger": "Added to audience: First Sale Blueprint Leads",
+    "emails": [
+      {
+        "day": 0,
+        "send": "right after opt-in",
+        "subject": "The First Sale Blueprint (your copy)",
+        "body": "Here it is: {SITE}/r/first-sale-blueprint/\n\nFive short chapters. About 10 minutes.\n\nDon't just read it. Do the exercise in Chapter 2. Write down three problems you've lived through and pick the one that hurts most. The offer builder in Chapter 3 takes it from there.\n\nOne favor. Hit reply and tell me the pain you picked. One line is fine. It tells your inbox I'm a real person, so my emails land where you'll see them. And I'll tell you straight if it's a good first product.\n\nRob"
+      }
+    ]
+  }
 }
