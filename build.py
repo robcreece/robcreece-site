@@ -292,6 +292,8 @@ import salespage
 salespage.build(dist, offers, site)  # no-menu sales letter replaces /pdf-profits/ (also at /pdf/)
 import dfyoto
 dfyoto.build(dist, offers, site)  # $7 -> $197 DFY thank-you/OTO page at /next/<token>/
+import excavation
+excavation.build(dist, site)  # The Excavation ($897) page with the free Everpitch training, noindex, off sitemap
 
 import links
 import blog, videos, links
